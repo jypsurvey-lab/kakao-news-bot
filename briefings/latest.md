@@ -1,164 +1,180 @@
-# ☀️ 아침 뉴스 브리핑 — 2026년 12월 16일
+# ☀️ 아침 뉴스 브리핑 — 2026년 12월 17일
 
 ## 📌 종합
 
-**속초∼강원 고성 고속도로 국가계획 반영…접경지역 발전 기대감**
-강원 동해안 북부를 연결하는 속초∼고성 고속도로와 내륙을 잇는 인제∼평창 고속도로 사업이 국가도로망 종합계획에 반영되었습니다. 이번 계획 확정으로 접경지역의 교통 인프라 개선과 지역 균형 발전에 대한 기대감이 높아지고 있습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216172900062
+**中왕이 "미중, 새로운 협력 공감대…투키디데스 함정 극복 가능"**
+왕이 중국 외교부장은 미중 정상이 새로운 협력 공감대를 이뤘다고 밝혔다. 그는 양국 간 '투키디데스 함정'을 극복하는 것이 충분히 가능하다고 강조했다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217074300089
 
-**배달 오토바이 통행 제한 두고 아파트와 배달기사 갈등 격화**
-서울 강남구의 한 아파트에서 단지 내 배달 오토바이 출입을 제한하자 배달기사들과 아파트 측의 대립이 연일 이어지고 있습니다. 배달노조는 국가인권위원회에 진정을 내고 아파트 측은 경찰에 신고하는 등 양측의 갈등이 법적 응수로 확대되는 양상입니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216095652004
+**승진 늘린 현대차그룹…AI·보안 분야는 삼성SDS 출신 인재 영입**
+현대차그룹이 신규 임원 승진을 늘리는 조직 개편을 단행했다. IT 계열사인 현대오토에버 대표이사로 삼성SDS 출신 신계영 부사장을 영입하며 AI 및 보안 분야 역량을 한층 강화했다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217066851003
 
-**사법연수원 법관교수들, 대법원장 탄핵소추 추진에 우려 표명**
-사법연수원 소속 법관교수들이 조희대 대법원장에 대한 정치권의 탄핵소추 추진 움직임에 대해 유감과 우려를 밝혔습니다. 이들은 부당한 탄핵 추진이 사법권의 독립성을 침해하고 법치주의를 흔들 수 있다고 지적했습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216173100004
+**한국석유공사, 베트남 15-1 해상광구에서 원유 발견**
+한국석유공사가 베트남 남동부 해상 15-1 광구의 적사자 구조에서 원유 탐사에 성공했다. 이번 발견으로 석유 자원 확보 및 상업적 개발에 탄력이 붙을 전망이다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217074400003
 
-**북한, 김정일 사망 15주기 앞두고 추모 분위기 조성**
-북한이 김정일 국방위원장 사망 15주기를 맞아 전국 각지에서 추모 행사를 개최하고 관련 소식을 연일 보도하고 있습니다. 북한 매체들은 추모 분위기를 고조시키며 내부 결속을 도모하는 모습을 보였습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216171900504
+**올해 증시 30일 폐장…내년 1월 4일 오전 10시 정규장 개장**
+2026년 국내 증권시장이 오는 12월 30일 거래를 끝으로 폐장한다. 2027년 첫 정규 시장은 1월 4일 오전 10시에 개장할 예정이다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217068000008
 
-**가수 MC몽, 내년 1월 비공개 결혼 발표**
-가수 MC몽이 교제 중인 연인과 내년 1월 결혼식을 올린다고 발표했습니다. 예식은 양가 친척과 가까운 지인들만 참석한 가운데 비공개로 진행될 예정입니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216094500005
+**'선거법 위반' 영종구청장 첫 재판…"허위사실 공표 의사 없어"**
+지난 지방선거 당시 거주 이력을 허위 공표한 혐의로 기소된 손화정 인천 영종구청장의 첫 재판이 열렸다. 손 구청장 측은 고의성이 없었다며 혐의를 부인했다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217075500065
 
 ## 💰 경제
 
-**증권사 유동성비율 규제 대상, 내년부터 49곳 전체로 확대**
-내년부터 국내 증권사의 유동성비율 규제 적용 대상이 기존 23곳에서 중소형사를 포함한 49개 전체 증권사로 대폭 확대됩니다. 금융당국은 금융시장 변동성에 대비해 증권업권 전반의 건전성 관리 강화를 추진할 방침입니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216161200002
+**한국은행 부서장·노조, 본점 지방 이전 움직임에 "논의 즉각 중단해야" 반발**
+정부의 한국은행 본점 지방 이전 검토 가능성에 대해 총재와 노조에 이어 부서장들도 공식적으로 반대 성명을 냈다. 여당 측은 미확정 사안에 대한 과도한 정치적 반응을 자제하라고 당부했다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217068900002
 
-**금융위, '횡령 미반영' 대우산업개발 전 회장 등에 과징금 13억 부과**
-금융위원회가 횡령 사실을 재무제표에 반영하지 않아 회계처리 기준을 위반한 대우산업개발 전 회장 등 관계자 3명에게 과징금 13억 원을 부과했습니다. 당국은 회계 투명성을 저해하는 부실 회계 행위에 엄정 대응하겠다고 밝혔습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216170400002
+**AI비서 경쟁에 앱 직접 조작하는 에이전트 가세…'클릭' 도전장**
+국내 인공지능(AI) 에이전트 시장에서 앱을 직접 제어하는 신기술 서비스 간 경쟁이 치열해지고 있다. 국내 AI 스타트업들이 차별화된 기능으로 시장 선점에 속도를 내고 있다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217062400017
 
-**금융위원장 "양극화·고금리 대응 위해 포용·생산적 금융 강화"**
-이억원 금융위원장은 고금리 지속과 경제적 양극화 심화에 대응해 금융정책의 포용성과 생산성을 더욱 강화하겠다고 강조했습니다. 아울러 인공지능 전환(AX)과 녹색 전환 등 변화하는 산업 환경에 맞춰 금융 지원책을 마련하겠다고 밝혔습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216158100002
+**소진공 "소상공인들, 연간 307조∼457조 규모 사회적 가치 창출"**
+소상공인시장진흥공단 연구 결과 소상공인들이 연간 최대 457조원에 달하는 사회적 가치를 창출하는 것으로 나타났다. 이는 지역 경제와 사회적 안정성에 기여하는 역할이 큼을 입증한다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217034300030
 
-**중기부 장관 "호남권 반도체 국가산단 추진에 중소기업 준비 필요"**
-이소영 중소벤처기업부 장관이 호남권 반도체 첨단 국가산업단지 조성에 대비해 지역 중소기업들도 신속히 참여 준비에 나서야 한다고 말했습니다. 중기부는 대기업의 산단 입지 결정에 맞춰 협력 중소기업들의 맞춤형 지원 체계를 구축할 계획입니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216144200030
+**실적 개선·주주환원 기대감에 지주사 주가 장 초반 강세**
+주요 계열사의 실적 개선과 주주환원 정책 확대에 대한 기대감으로 지주사 주가가 강세를 나타냈다. 시장에서는 자사주 매입과 배당 확대 가능성이 호재로 작용한 것으로 보고 있다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217072400008
 
-**JW, AI 기반 자율 합성 시스템 독점 계약…사업 본격화**
-제약·바이오 기업 JW가 글로벌 AI 기술 기업 엑스탈파이와 독점 계약을 맺고 AI 및 로보틱스 기반 자율 합성 시스템 국내 사업을 본격화합니다. 회사는 이번 신기술 도입을 통해 신약 후보물질 발굴과 연구개발 효율성을 대폭 높일 계획입니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216167100017
+**교보SBI저축은행, 소아암 환아 위해 헌혈증 500매 기부**
+교보SBI저축은행이 소아암 어린이의 치료 지원을 위해 한국백혈병어린이재단에 헌혈증서 500매를 전달했다. 이번 기부는 임직원들의 적극적인 참여로 이루어졌다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217073200002
 
 ## 🌍 국제
 
-**방일 한국인 수, 사상 처음으로 연간 1,000만 명 돌파**
-올해 일본을 방문한 한국인 수가 사상 처음으로 1,000만 명을 넘어섰습니다. 도쿄·오사카 등 대도시뿐만 아니라 소도시와 지방 소도시로 향하는 관광객 발길이 급증한 것이 주요 원인으로 분석됩니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216127551009
+**이스라엘 오발로 시리아 유엔평화유지군 네팔대원 4명 사망**
+이스라엘군의 포탄 오발로 시리아 남부 완충지대 내 유엔 시설이 피격당해 네팔 대원 4명이 목숨을 잃었다. 국제사회는 완충지대 내 평화유지군 안전 확보 조치를 촉구했다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217000752079
 
-**FT "미 상무장관, 한미 회담 전 삼성 지분 15% 요구했었다"**
-파이낸셜타임스는 하워드 러트닉 미 상무장관이 작년 한미 정상회담을 앞두고 미국 정부가 삼성 지분 15%를 확보하는 방안을 요구했다고 보도했습니다. 해당 제안의 구체적 배경과 실현 여부에 대해 관심이 쏠리고 있습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216163700009
+**미중 AI 패권다툼에 중국기업 "총알받이 되란 말이냐" 우려**
+미국과 중국 간 인공지능(AI) 패권 다툼이 심화되면서 중국 기술 기업들의 불안감이 커지고 있다. 현지 기업들은 양국 규제 사이에서 경영 불확실성이 지속되는 상황을 우려하고 있다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217070600009
 
-**영국 총리, AI 활용 사이버공격 위험성 경고**
-앤디 버넘 영국 총리가 금융기관을 겨냥한 AI 기반 사이버공격의 위협을 경고했습니다. 버넘 총리는 공격 발생 시 은행 계좌 인출 차단 등 심각한 사회적 혼란이 야기될 수 있다고 지적하며 방어 체계 강화를 당부했습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216170300081
+**구글, 최고수준 보안AI 제미나이 티타늄 출시…GPT·클로드 제쳐**
+구글이 사이버 공격 방어에 특화된 인공지능 모델 '제미나이 티타늄'을 출시했다. 구글 측은 주요 경쟁 모델인 GPT와 클로드보다 뛰어난 방어 성능을 갖췄다고 설명했다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217068100091
 
-**캐나다 정부, 사이버공격 대비 가정 내 3일치 비상용품 준비 권고**
-캐나다 정부가 급증하는 사이버공격으로 인한 인프라 마비 가능성에 대비해 국민들에게 지침을 발표했습니다. 정부는 각 가정에 사흘 분량의 비상용품과 현금을 사전에 준비할 것을 당부했습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216160000009
+**英, BBC 수신료제도 2028년 개편…'비시청 가구도 납부해야'**
+영국 정부가 공영방송 BBC의 재정난 타개를 위해 2028년부터 TV 시청 여부와 관계없이 전 가구에 수신료를 부과하는 개편 방안을 추진한다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217068500009
 
-**필리핀 바다서 20시간 표류하던 한국인 모자 극적 구조**
-필리핀 해안에서 스노클링을 즐기다 조류에 밀려 5km 이상 표류한 한국인 모자가 20시간 만에 무사히 구조되었습니다. 구조된 이들은 전신 탈수 증상을 보였으나 생명에는 지장이 없는 것으로 전해졌습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216166000704
+**日 데이터센터 소음·열 배출 논란에 종합대책 마련**
+일본 정부가 AI 확산에 따라 급증하는 데이터센터의 소음과 열 배출 문제에 대응하기 위해 종합 대책 수립에 나섰다. 주거 지역 인근의 환경 피해를 줄이기 위한 규제가 마련될 예정이다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217059700009
 
 ## 🏭 산업
 
-**국토부 "중국산 테슬라 FSD 도입 전 국내 도로 안전성 확보 검증 필수"**
-국토교통부가 중국산 테슬라 차량의 완전자율주행(FSD) 기능 도입 특례와 관련해 국내 도로 환경에서의 안전성 검증이 전제되어야 한다는 입장을 밝혔습니다. 정부는 국내 도로 여건에 적합한 안전 가이드라인 준수 여부를 철저히 검토할 예정입니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216171200003
+**AI에 말 걸면 기분까지 살펴 음악 추천…'멜론 AI' 베타 테스트**
+카카오엔터테인먼트가 대화형 AI 음악 서비스인 '멜론 AI'의 비공개 베타 테스트를 진행한다. 이용자의 상황과 감정을 파악해 맞춤형 음악을 추천하는 기능이 강화되었다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217066100005
 
-**방미통위, SK브로드밴드 법인 분할 조건부 승인**
-방송미디어통신위원회가 SK브로드밴드의 데이터센터(DC) 및 해저케이블 사업 부문 물적 분할 신청을 조건부 승인했습니다. 당국은 사업 분할 이후에도 서비스 안정성과 이용자 보호 조치가 지속되도록 조건을 이행할 것을 주문했습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216170700017
+**방미통위·방미심위, 건강정보프로그램 연계편성 개선 토론회**
+방송미디어통신위원회와 심의위원회가 건강정보 프로그램의 효능 과장 및 홈쇼핑 연계편성 문제를 논의하는 토론회를 개최했다. 시청자 권익 보호와 제도 개선 방안이 집중 다뤄졌다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217068700017
 
-**농식품부, 대설·한파 대비 긴급 농업 피해 상황 점검**
-농림축산식품부가 농촌진흥청 및 지방자치단체와 함께 겨울철 대설과 한파에 따른 농업 분야 피해 예방 대책 회의를 개최했습니다. 당국은 농작물과 농업 시설물 관리 현황을 점검하고 피해 발생 시 신속 지원에 나서기로 했습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216151900030
+**심평원·도로교통공단, 강원 공공기관 혁신 경진대회 대상**
+건강보험심사평가원과 한국도로교통공단이 '제8회 강원혁신도시 공공기관 혁신 우수사례 경진대회'에서 공동 대상을 수상했다. 혁신적 업무 개선과 지역 상생 성과를 높이 평가받았다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217071800062
 
-**울릉크루즈, 항만 정박 중 선박 손상에 해양 당국 시설 개선 요구**
-울릉크루즈 측이 포항 항구 정박 중 강풍과 파도로 인해 여객선이 훼손되자 항만 시설의 안전성 강화를 요구했습니다. 선사 측은 추가 피해 방지를 위해 파도를 막아줄 방파제 및 정박 시설의 빠른 보완이 필요하다고 주장했습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216170100053
+**카카오게임즈, '도깨비의세계' 한복·부채 전시**
+카카오게임즈가 자체 게임 IP를 바탕으로 제작한 한복과 부채 등 전통문화 상품을 공개했다. 게임 요소와 한국 전통 예술의 융합을 추진하는 취지다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217070300017
 
-**울산플랜트건설노조, 지역 경제 활성화 위해 6억 5천만 원 상당 상품권 구매**
-민주노총 전국플랜트건설노조 울산지부가 지역 소상공인 지원과 골목상권 활성화를 위해 온누리상품권 6억 5천만 원어치를 구매하기로 결정했습니다. 노조 측은 조합원들에게 상품권을 지급해 지역 내 소비 촉진을 도모할 계획입니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216165300057
+**광명시, 아파트단지 조성에 따른 보행로 단절 막는다**
+경기 광명시가 대규모 공동주택 단지 개발로 인한 주민들의 보행로 단절을 방지하기 위해 공공보행로 지정 및 관리 대책을 발표했다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217073800061
 
 ## ⚖️ 사회
 
-**사법연수원 교수 및 법원 판사들, 대법원장 탄핵 소추 움직임에 유감**
-사법연수원 법관교수들과 대전가정법원 판사들이 조희대 대법원장에 대한 탄핵소추 추진에 대해 연이어 유감과 우려를 표명했습니다. 이들은 정치권의 대법원장 탄핵 시도가 사법권의 독립을 훼손할 우려가 크다며 신중한 접근을 요구했습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216172500063
+**'법카 유용 혐의' 괴산군수, 정식재판 취하…벌금 100만원 확정**
+법인카드 사적 유용 혐의로 벌금형 약식명령을 받은 뒤 정식재판을 청구했던 송인헌 충북 괴산군수가 소를 취하했다. 이에 따라 벌금 100만 원 형이 원심대로 확정됐다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217072600063
 
-**고려대 교내 '대법원장 탄핵 찬성' 대자보 연속 훼손돼 경찰 고발 예정**
-고려대학교 캠퍼스 내에 붙은 조희대 대법원장 탄핵 찬성 대자보가 훼손되는 사건이 재차 발생했습니다. 대자보 작성자 측은 행위자를 찾기 위해 경찰 고발 등 법적 대응에 나설 방침이라고 밝혔습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216149351004
+**유학생 표준입학허가서 30명분 일괄등록…대학 행정부담 경감**
+외국인 유학생 비자 발급용 표준입학허가서를 기존 단건 입력에서 최대 30명까지 일괄 등록할 수 있도록 행정 시스템이 개선됐다. 대학의 관련 업무 효율이 한층 높아질 전망이다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217075000371
 
-**강릉 어린이집 아동학대 CCTV 영상 법정 공개…부모 측 엄벌 촉구**
-강원 강릉의 한 어린이집 보육교사들이 원생들을 학대한 혐의로 기소된 재판에서 범행 장면이 담긴 CCTV 영상이 공개되었습니다. 피해 아동 부모들은 법정에서 가해 교사들에 대한 엄중한 처벌을 강하게 요구했습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216171300062
+**전남광주시, '민형배 시장 공약' 시민주권 정부 제도화 나선다**
+전남광주통합특별시가 민형배 시장의 핵심 공약인 '시민주권 정부' 구현을 위한 조례 개정 등 행정적·제도적 기반 조성 작업에 본격 착수했다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217073000054
 
-**정강선 전북체육회장 3선 연임 성공**
-정강선 전북특별자치도체육회장이 경선 결과 총 621표 중 339표를 획득해 3선 연임에 성공했습니다. 정 회장은 지역 체육 발전과 체육인 복지 향상을 위해 계속 노력하겠다는 소감을 전했습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216171600055
+**충북 사랑의열매 차량지원사업 전달식 열려**
+충북도와 충북사회복지공동모금회가 도청에서 복지 시설 지원을 위한 '사랑의열매 차량 전달식'을 개최했다. 전달된 차량은 도내 복지 사각지대 현장에 배치된다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217075600064
+
+**사직야구장 재건축 추진 촉구 서명 7만7천여명 부산시의회 전달**
+부산지역 시민 7만7천여 명이 서명한 사직야구장 재건축 조속 추진 촉구 서명부가 부산시의회에 전달됐다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217072100051
 
 ## 🎭 문화
 
-**BTS 정국 피처링 코드 쿤스트 신곡, 빌보드 '디지털 송 세일즈' 1위**
-그룹 방탄소년단(BTS) 정국이 피처링으로 참여한 코드 쿤스트의 신곡 '러브 이즈 블라인드'가 미국 빌보드 '디지털 송 세일즈' 차트 1위에 올랐습니다. 글로벌 음원 시장에서 두 아티스트의 협업에 대한 관심이 지속되고 있습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216166900005
+**속초시립박물관 캐릭터 이모티콘 무료 배포…'모리·노리·어리'**
+강원 속초시립박물관이 박물관 대표 캐릭터인 '모리·노리·어리'를 카카오톡 이모티콘으로 제작해 시민들에게 무상 배포한다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217076100062
 
-**방송미디어통신위원회, MBN 재승인 의결…유효기간 5년**
-방송미디어통신위원회가 종합편성 방송채널사용사업자인 MBN에 대한 재승인을 의결했습니다. 이번 재승인으로 MBN의 방송 사업 유효기간은 2031년까지 5년 연장되었습니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216168500017
+**충주시, 유종호 시인과 업무협약…문학자료실 등 조성**
+충북 충주시가 원로 문학평론가 유종호 시인과 협약을 맺고 문학자료실 조성을 추진한다. 시인의 문학적 성과를 조명하고 지역 문화 자산으로 활용할 계획이다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217073600064
 
-**문화역서울284서 '비밀의 성탄역 2026' 크리스마스 마켓 개최**
-공예품과 디자인 상품을 둘러보고 공연을 즐길 수 있는 크리스마스 마켓 '비밀의 성탄역 2026'이 문화역서울284에서 열립니다. 방문객들을 위한 다양한 전시 및 체험 프로그램이 함께 운영됩니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216166100005
+**'공공디자인으로 일상을 이롭게'…2030년까지 종합계획 추진**
+정부가 공공디자인 정책 기반 확충과 국민 삶의 질 향상을 위한 '2030 공공디자인 진흥 종합계획안'을 확정하고 추진에 나선다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217067000005
 
-**조선통신사학회, 한일 양국 우호 증진 공로로 일본 외무대신 표창 수상**
-조선통신사학회가 한일 양국 간의 학술 교류와 우호 친선 증진에 기여한 공로를 인정받아 일본 외무대신 표창을 받았습니다. 학회 측은 조선통신사 연구와 민간 교류 사업을 지속적으로 이어갈 방침입니다.
-기사 원문: https://www.yna.co.kr/view/AKR20261216134600051
+**아이들 미연, 내년 1월 생일 기념 첫 팬콘서트**
+그룹 (여자)아이들의 미연이 내년 1월 31일 서울 예스24라이브홀에서 생일을 맞이해 첫 단독 팬콘서트를 개최한다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217074700005
+
+**신동빈 회장, 롯데뮤지엄 '미셸 들라쿠아' 관람**
+신동빈 롯데그룹 회장이 서울 롯데뮤지엄에서 열리고 있는 화가 미셸 들라쿠아의 개인전을 찾아 작품을 둘러보았다.
+원문 링크: https://www.yna.co.kr/view/AKR20261217064200030
 
 ## 🇺🇸 미국경제
 
-**뉴욕증시, 추가 긴축 우려에 하락…엔비디아 연중 최저치 경신**
-미국 연준의 긴축 기조가 장기화될 수 있다는 우려가 퍼지면서 뉴욕증시 주요 지수가 일제히 하락 마감했습니다. 특히 기술주 전반에 매도세가 쏠리며 엔비디아 주가는 연중 최저치를 기록했습니다.
-기사 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MbmhuenJiMm9xbkdFTGZ0X0tmNWQ0STRGMnFEaXdjNVBYek1xeldzTFNnY3hpM3pnNDlFaFRzb0lSVUZWY0ROY1Y4OFdrMWowTVVIRXl4UjBGMm_SAWBBVV95cUxPLVM0b0w4Wm1wWTBVMUtmdUdaZWxhQ0ZDOG9tdmZlMmQ2QTliWTVUejRmNEZQNGFsaDF0T20tcTh2TjdiclYtbENfQnFITm1fVGVycFlUbXJPZ05GQUpJLUQ?oc=5
+**뉴욕증시, AI 반도체주 강세 힘입어 일제히 상승…나스닥 1.5%↑**
+인공지능(AI) 및 반도체 관련 기술주의 주가 상승에 힘입어 뉴욕증시 3대 지수가 일제히 오름세로 마감했다. 특히 기술주 중심의 나스닥 지수가 큰 폭의 상승세를 보였다.
+원문 링크: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fQzVFMEFxV2pzZzFXRlpEY3NuVDhBX29XQk5FdG4zVnE1QUYzc1VKVmxEMnNpVXVBVjZJSmF3cnJxMHM5MTd4Sm0wcDFYZ3llelBSYzJZS3pSOWfSAWBBVV95cUxNQkhUNTFxY1RPaTkyYVFsSy1VZmhBT3JNQ2s3RG5mVU9ab0V4ekpNYnF6VERNMkliZ3p1N1hiV3RPMFBfcmU5X2ZsU2V2TUo1ZmRuNkdraThuaEpvb2lSVzI?oc=5
 
-**골드만삭스, 연준의 마지막 금리 인상 시점 내년 1월로 앞당겨**
-골드만삭스가 미국 연방준비제도(Fed)의 마지막 기준금리 인상 시점 전망을 기존 내년 3월에서 내년 1월로 앞당겼습니다. 물가 압력이 지속됨에 따라 조기 금리 인상 마무리가 이뤄질 것이라는 분석입니다.
-기사 원문: https://news.google.com/rss/articles/CBMicEFVX3lxTE5vNGpHUmZyM2Y3LXktOVVscmh6R2R3WUVlM1AzbVFYX0FXb3U2aDNrTWJDRWZ2VWVUdG8tcjFta3F1Z2lYdEU2elRFVTBEWW1EaU9zWnphYkFLV3B0ZVk2WW9kSjljOU8wZEllUUFvN3TSAXRBVV95cUxOdVNPVmRERmo2bjkyMUFOYl84dHh2WkNhYXQtblY2NFRDbmNkZGNya0N2ZFVuT2N3X2l4c0l2dlYwcHFibkRSakczTm9NN0tFT2hkZGZ0LVNLUVAyNUxKMVBSbTIzeDIyNllTY3MzOGVhX0hjNA?oc=5
+**美 달러화 가치 20개월 만에 최고치…연준 금리 인상 전망 반영**
+미 연방준비제도(Fed)의 추가 긴축 기대감이 반영되면서 미 달러화 가치가 20개월 만에 가장 높은 수준을 기록했다. 시장에서는 금리 고점 도달 시점이 연기될 가능성을 주시하고 있다.
+원문 링크: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBETkdjU1pGcEh1WXBUSUdFZFZaOUdFc0tKMDlJQ1ZNTlRKZ3JHWWtNTG03NGpKWHlScGhuQl9kRWFtMXNhdlZoWUgtNEhnN3JPd0gxdmtaQjdVSnB0MEE?oc=5
 
-**미 국채 수익률 곡선 변동…연준 긴축 통례 및 과잉 대응 논란**
-미국 국채 일드커브(수익률 곡선)의 변동성이 확대되면서 시장 전문가들 사이에서 연준의 긴축 정책이 정당한 조치인지 혹은 경기 침체를 유발하는 과잉 대응(오버킬)인지에 대한 논의가 이어지고 있습니다.
-기사 원문: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMUmxjN040MzNSamhIQmkxSldUYU9mYjBWaV9ta2NsbjlPTHhVYmkxZ0VGSG5wVHhfQUZ1VjBITV9zb2xOMXY4MFdXSU92QVdJVnU5SnBWQTZYU3FC?oc=5
+**'비둘기파' 윌리엄스의 변심…美 연준, 관세발 2차 인플레 경계**
+연준 내 대표적 온건파인 존 윌리엄스 뉴욕 연은 총재가 관세 부과에 따른 2차 인플레이션 발생 가능성을 경고하며 매파적 입장으로 선회했다. 통화정책 완화 시점이 지연될 수 있다는 전망이 나온다.
+원문 링크: https://news.google.com/rss/articles/CBMib0FVX3lxTE0yT0hFYnFtRkh6aThrXzI3eTZZSGJySTBTRlg0WU1oS3RfQzRlc1VzTFRUVVZlYnF4V1ptVm9TUnJUY2hPUldtRDJFUXctYjhpZE4wUlg1RmxrRDliQ2trMzlDTU5LdFVIa2pVeHNOWQ?oc=5
+
+**월가 전문가 "연준, 내년 1월 마지막 금리 인상…추가 긴축은 정책 실수"**
+월가 전문가들은 연준이 내년 1월 한 차례 더 금리를 인상한 뒤 인상 행진을 마무리지어야 한다고 분석했다. 도를 넘은 추가 긴축은 미국 경제를 후퇴시킬 수 있다는 경고도 이어졌다.
+원문 링크: https://news.google.com/rss/articles/CBMickFVX3lxTE9oQ2pFbkRPbEZpeFhPVVEwV2hGVFB4eTNTVGNPWUxqcmpnV01obXliVFBqQzRXeHZaV2ZsOUFuNU1QNFE2XzQxcy1jVjFUQ1NLT3RJOExlWEFCRmlhUXBCZWE2VW5uZ1VIb3ZxdzlObmpBUQ?oc=5
+
+**MUFG "내년 1분기 연준 매파 기조 정점…이후로 채권금리 하락"**
+글로벌 금융그룹 MUFG는 연준의 매파적 통화정책 기조가 내년 1분기에 정점에 도달할 것으로 전망했다. 이후 정책 완화 기대감으로 미국 국채 금리가 하락세로 전환될 것으로 예상했다.
+원문 링크: https://news.google.com/rss/articles/CBMicEFVX3lxTE1uTnRxMGY5RUVTWHNVQmZzclpTcGFqc0hjWnAySGVwMVFTR3Z5S24tcUNvUFRjREY5UEZ4cUJlSU8xUVJHTHQzbE9rekZNQnRXamc0VVhxeTZaZnpPQkhyZTg0Q053NjJMQXloMUoxclk?oc=5
 
 ## 🏠 부동산
 
-**재건축 조합장들, 청와대 앞 삭발 투쟁…재건축 초과이익 환수제 반발**
-수도권 재건축 사업지 조합장들이 청와대 앞에서 삭발 시위를 벌이며 재건축 초과이익 환수제(재초환) 폐지와 부담금 과다 책정 개선을 요구했습니다. 이들은 과도한 부담금으로 사업 추진이 불가능하다며 불합리한 제도의 시정을 촉구했습니다.
-기사 원문: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oY0Z2VlZzOUJMWmtPVmt3dk1GQ0NjTWJGUDR4Q2c1ajM3UUtlTFBEWUExZ3VvdDUydWdYZ1Z6RTJZRzN4WnBZQ2E3YmVfa1RyaVdKTjlBLXF0Zw?oc=5
+**"재초환 폐지하라" 들고일어난 전국 재건축 조합**
+전국 주요 재건축 조합들이 재건축초과이익환수제(재초환) 폐지를 요구하며 공동 대응에 나섰다. 조합원들은 과도한 부담금으로 인한 사업성 악화를 주장하고 있다.
+원문 링크: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWi1zRVBzdkliSm9pX2tQSXVsVzUyUEV5TlpUaFd2QTRJQW1JMTJsUFlaNjA4TEFTdmlEYTNWaHhyTXhaS0lvdUU0SzNZV0NMaG91ZUtaZ2psWU5IXzZPQWYyNkctVGNtX1ZicHdEbVE5YW9hbFJRWHlfNGFucjYyajI0MFFnNDRB?oc=5
 
-**서울 노원구, 상계주공1단지 재건축 조합설립추진위원회 승인**
-서울 노원구가 상계주공1단지 아파트의 재건축 조합설립추진위원회 구성을 승인했습니다. 이에 따라 상계동 일대 노후 단지들의 정비사업 추진이 더욱 탄력을 받을 전망입니다.
-기사 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pVjA2bzVVNTMxWkFtM1ZTRzE1YlU5UThWWVRzbWxDZXRDUzhpcHN6alpQWUZYTVhWSFlMZkFacWVUR2hLUXlLa3QxZTFKd1RLWTJ6RHdPVEh5eknSAWBBVV95cUxQMERaOFRjc1RPWVRRUTRTekd1RUROTFlIbG50dWpRYlY2NTRfS21BUTZfWk5zX0tzdm03Y3hPV2RkZWwzVGtCLWhPQ3pEWWlnUzhkMk9zOTRrUVoxNjJDcEQ?oc=5
+**1주택자 전세대출 연장 여부 1월 앞두고 관심 집중**
+1주택자의 기존 전세대출 만기가 다가오면서 연장 가능 여부를 둘러싸고 대출자들의 불안이 커지고 있다. 금융권의 대출 규제 기조가 지속되는 가운데 정부 대응이 주목받고 있다.
+원문 링크: https://news.google.com/rss/articles/CBMiaEFVX3lxTE09LWYwQ1pOenVtVWg4aVJ6ZXM2b0NuNmlsaTluWjFXUWxtMDFWQTdZUDIxUnE2NFhZNl9uWVhiSmk4UFI5ODdBRDNhSFVZMzlYRl9kQ2liYkV1WFBib3FYTXkxS1ZnWlJG0gFsQVVfeXFMTUFhZnlONnFLZGdRVnEzWmItdVRseDNPZFlVTHBWR0VLQXVIOG93U3g3cWQyOVdEMTctWC1oNWFqYU8tazZUWWVJYTRfcnNveElIa3VXcVFCODF3SnFPNWQyUWQ4c0RqdW1VUXhE?oc=5
 
-**강남 재건축 단지서 임대주택 동·층 배치 두고 조합원 갈등 심화**
-강남권 재건축 추진 단지들에서 임대주택을 저층이나 특정 동에 집중 배치하려는 조합원들과 이를 시정하려는 당국 간의 갈등이 커지고 있습니다. 로열층 배치를 둘러싼 조합원 내 의견 대립도 과열되는 양상입니다.
-기사 원문: https://news.google.com/rss/articles/CBMickFVX3lxTE5aUXh4QW9scDVWaWFIVlljLS1FaUc5SjNwSk9vcU9YVnZ2Ml9xVDFJNGNCMnUxc0pfaDJ2b01vRzVqM0E5c1ZRYVNtSUJHTGx3MmphdG9OVjlISTBrQk0xV05PX2xiVVdjS2Y0dFVHUlgzQdIBdkFVX3lxTFBZOHdvc0xFZHFuclVLbUFhUWpBVVczVHFSY29peE1vbmJxdF9KeFptWmlBclR4V1Ezb3RzVURBb0N1UkNtZ3N1ZkZZQlQxaC1EVDQ2cmdrZlFMQTZPaFpOQzNjY19HUFpuZGQ3ZHZtdHhfX1ktY2c?oc=5
+**자양7구역, 한강변 1,065세대 단지로 재건축**
+서울 광진구 자양7구역이 한강변 최고층 1,065세대 규모의 아파트 단지로 정비되는 재건축 사업을 본격 추진한다.
+원문 링크: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkMWJ3TXRLc1Q5YWFzcG91dXRnRTE3eFBTNTlqS3pTQnNJMDNtVUxNOEY3eVJ2Q21CcmlOLU1WZElld2tMdjdySzA1aVREaXdVaG5ZRmJmYWJ4OS0zencwT1lEZWNBZ0NE?oc=5
 
-**수도권 매매·전세 시장 양극화…성북·도봉 등 전세 수요만 과열**
-수도권 주택 매매시장은 대출 규제와 금리 부담으로 관망세가 짙은 반면, 전세 시장은 매물 부족 속에 상승세가 이어지는 양극화 현상이 나타나고 있습니다. 특히 성북구와 도봉구 등 일부 지역에서는 전세 수요가 몰리면서 수급 불균형이 심화되고 있습니다.
-기사 원문: https://news.google.com/rss/articles/CBMicEFVX3lxTE89VXlpNXZNRmx0LWJCY2NWeUNndUwzb3dhbzhra210a0lEUWxROTdBM3Q1VktEVUpRajBLb0ZLWkRPQ29YdXpzR1RObzVaV1BvbmkxVG9rOGhXcG9fV0FVeWRUaWlTRDNXZnhZb3ZfN08?oc=5
+**사라지는 전세… 월세 전환 가속화에 주거비 부담 가중**
+수도권을 중심으로 전세 물량이 축소되고 월세 전환이 빠르게 진행되면서 가계의 주거비 부담이 늘고 있다. 시장 구조 전환에 따른 주거 안정 대책 마련이 요구된다.
+원문 링크: https://news.google.com/rss/articles/CBMiakFVX3lxTE5DZmNsQ0NHUFA0OWVFanBMR203UUlkaDdOODRWb1lVVkhvYjhKa1VyVFJUcDIyeGQtMmRPdGEzNGNvZU9rRTBDek85S015UFNydzhvWHdvWmFmdVVsc3lPNUlBOU0wa0pCbVE?oc=5
 
-**분양시장서 서비스 면적 특화 설계 적용 단지 흥행 지속**
-최근 신규 분양 시장에서 발코니 확장 등 실사용 면적을 넓혀주는 서비스 면적 특화 설계가 청약 성패를 가르는 요소로 떠오르고 있습니다. 체감 공간을 늘린 평면 설계 단지들이 실수요자들의 높은 호응을 얻고 있습니다.
-기사 원문: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSTdSOUJzZTdyTG9mSHpnMlZxcVVTOTZKb0dLTFE0cXgzNTFOQjdVYi1CWl9FakhpSVpRVnNtaUZ1blU1akx1V1A0a3EweFE5WUMxN18xeTZIOGxiVnc?oc=5
+**인천도시공사, 연수구 청학 장기전세 임대아파트 8세대 리모델링**
+인천도시공사가 연수구 청학동 장기전세 임대아파트의 노후 세대 리모델링 공사에 착수했다. 임대주택 주거 환경을 개선하기 위한 사업의 일환이다.
+원문 링크: https://news.google.com/rss/articles/CBMicEFVX3lxTE1rQnJCZnNybHIwS0V3Zzd1ZjFGSWlXaHFVTXNtZS1xQXdHcXZlMjk0c09uWHgzOXBpLUx0MjZuNHlsRTA5WE5MejNQOTRlYkJXUzRnWWhiNEJPdDVkVS1vV2Vic1BrTjJyWExoX3ByNnQ?oc=5
 
 ---
 연합뉴스 RSS 기반 · 자동 생성 브리핑
