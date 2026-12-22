@@ -1,172 +1,164 @@
-# ☀️ 아침 뉴스 브리핑 — 2026년 12월 20일
+# ☀️ 아침 뉴스 브리핑 — 2026년 12월 22일
 
 ## 📌 종합
 
-**"세제개편 반영시 5년간 종부세수 5.2조원↑"…국회예정처 추계**
-공시가격이 오르지 않는다고 전제하더라도 세제개편안을 반영하면 개인 주택분 종합부동산세가 5년간 5조 원 이상 증가할 것이라는 추계가 나왔습니다. 국회예산정책처는 세율 조정 및 과세표준 개편 등이 종부세수 증가에 영향을 미친 것으로 분석했습니다.
-https://www.yna.co.kr/view/AKR20261220004400003
+**일본 오사카 복합리조트 개장 시 강원랜드 연 44만 명 이탈 예상**
+2030년 일본 오사카에 복합리조트가 개장하면 강원랜드 이용객이 연간 44만 명 이상 줄어들 것으로 예상되었습니다. 이에 따라 국내 카지노 산업의 경쟁력 강화를 위한 규제 개선 필요성이 제기되고 있습니다.
+https://www.yna.co.kr/view/AKR20261222090600030
 
-**GS25 '떡볶퀸 시리즈' 누적 판매량 150만개 돌파**
-GS25가 인플루언서 '떡볶퀸'과 협업해 선보인 떡볶퀸 시리즈가 누적 판매량 150만 개를 넘겼습니다. 차별화된 레시피와 특화 마케팅이 소비자들의 긍정적인 반응을 이끌어낸 것으로 평가받습니다.
-https://www.yna.co.kr/view/AKR20261220012600030
+**중대범죄수사청, 전 직장 기술유출 의혹으로 한화오션 거제사업장 압수수색**
+중대범죄수사청이 전 직장의 기술을 유출했다는 의혹과 관련해 한화오션 거제사업장에 대한 압수수색을 진행하고 있습니다. 수사 당국은 관련 자료를 확보해 기술 유출 경위와 불법성 여부를 조사하고 있습니다.
+https://www.yna.co.kr/view/AKR20261222092600004
 
-**직장갑질119, 국회의원 보좌진 노동인권 실태 보고서 발표**
-시민단체 직장갑질119가 국회의원 보좌진의 노동 환경과 인권 침해 실태를 조사한 보고서를 공개했습니다. 보고서에는 의원의 개인적 심부름이나 사적 과제 수행 등 부당 지시와 열악한 근무 여건에 대한 고발이 담겼습니다.
-https://www.yna.co.kr/view/AKR20261220011500004
+**중간선거 참패 및 내정 난항으로 트럼프 행정부 국정 동력 약화 우려**
+중간선거 참패와 당내 내분 등으로 도널드 트럼프 미국 대통령의 여당 장악력이 약화하고 있습니다. 현지 언론과 전문가들은 트럼프 정부가 조기에 국정 동력을 잃는 레임덕 상황에 직면할 수 있다고 분석했습니다.
+https://www.yna.co.kr/view/AKR20261222083300009
 
-**인천시, 강화 현미·옹진 톳 넣은 발효 빵 시제품 개발**
-인천시가 지역 특산물인 강화도 현미와 옹진군 톳을 활용한 발효 빵 시제품 3종을 개발했다고 밝혔습니다. 이번 개발은 지역 농수산물 소비를 촉진하고 건강 및 숙면 기능성을 강화하기 위해 추진되었습니다.
-https://www.yna.co.kr/view/AKR20261220010600065
+**음주운전 후 추가 음주한 30대, '김호중 방지법' 적용으로 벌금형**
+음주운전 사고를 낸 뒤 처벌을 피하고자 추가로 술을 마신 30대 남성이 개정된 도로교통법인 이른바 '김호중 방지법'에 따라 벌금형을 선고받았습니다. 이번 판결은 사고 후 추가 음주 행위에 대해 엄격한 처벌 기준을 적용한 사례입니다.
+https://www.yna.co.kr/view/AKR20261222091900065
 
-**땅끝 해남에서 한 해 마침표·새해 맞이 행사 개최**
-전남 해남 땅끝마을에서 한 해를 마무리하고 새해를 맞이하는 해넘이·해맞이 행사가 다채롭게 개최됩니다. 다채로운 문화 공연과 각종 체험 프로그램이 준비되어 방문객을 맞이할 예정입니다.
-https://www.yna.co.kr/view/AKR20261218100500054
+**헌법재판소, 첫 재판소원 사건 선고 예정…확정판결 취소 여부 주목**
+헌법재판소가 오는 23일 법원의 확정판결에 대한 헌법소원인 '재판소원' 사건의 첫 선고를 진행합니다. 대법원의 확정판결이 헌재에 의해 취소되는 실제 사례가 나올지 법조계의 관심이 쏠리고 있습니다.
+https://www.yna.co.kr/view/AKR20261222090500004
 
 ## 💰 경제
 
-**제2차 공공기관 지방 이전 발표 앞두고 한국은행 이전 논란**
-정부의 공공기관 지방 이전 계획 발표를 앞두고 중앙은행인 한국은행 내부에서 조직적인 반발 기류가 나타나고 있습니다. 한국은행의 중앙은행으로서의 역할 유지와 지역 균형 발전 논리가 맞물리며 논란이 이어지는 양상입니다.
-https://www.yna.co.kr/view/AKR20261219058600546
+**국고채 금리 대체로 하락…3년물 연 3.521% 기록**
+22일 국내 채권시장에서 국고채 금리가 대체로 하락세를 보였습니다. 3년 만기 국고채 금리는 장중 연 3.521% 수준을 나타냈습니다.
+https://www.yna.co.kr/view/AKR20261222092900008
 
-**국내 신용평가사, LG전자 신용등급 전망 잇따라 상향**
-국내 주요 신용평가사들이 LG전자의 신용등급 전망을 잇따라 상향 조정했습니다. 가전 사업의 견조한 실적 유지와 전장(VS) 사업의 지속적인 성장세가 평가에 긍정적으로 반영되었습니다.
-https://www.yna.co.kr/view/AKR20261218136000003
+**셀트리온, 비만치료 신약 후보물질 독성시험 완료…내년 1월 FDA 임상 신청**
+셀트리온이 개발 중인 비만치료제 후보물질 'CT-G32'의 주요 독성시험을 완료했습니다. 셀트리온은 내년 1월 미국 식품의약국(FDA)에 임상시험 계획을 신청할 예정입니다.
+https://www.yna.co.kr/view/AKR20261222086900017
 
-**내년 실손보험료 8∼9% 인상 전망…자동차보험료도 인상 추진**
-내년도 실손의료보험 보험료가 전 세대 평균 8∼9% 수준으로 인상될 것으로 전망됩니다. 손해율 상승 여파로 자동차보험료 역시 추가 인상이 추진되고 있어 가계의 보험료 부담이 가중될 것으로 보입니다.
-https://www.yna.co.kr/view/AKR20261219036100002
+**이재명 대통령, 공공부문 꼼수 단기계약 관행 강하게 비판**
+이재명 대통령은 공공부문에서 비정규직 노동자와 364일 단위 등 불합리한 쪼개기 계약을 체결하는 관행을 지적하며 강하게 질타했습니다. 이 대통령은 노동관계법을 회피하려는 꼼수 계약의 근절을 지시했습니다.
+https://www.yna.co.kr/view/AKR20261222087000001
 
-**맥쿼리증권 "한국 증시 저평가 상태…내년 재평가 가능성 주목"**
-맥쿼리증권은 한국 증시의 기업 이익 증가에도 주가가 하락해 밸류에이션 매력이 높아진 상태라고 분석했습니다. 다만 실제 투자 유입과 주가 반등이 이루어지기 위해서는 내년도 실적 눈높이 조정 과정이 관건이라고 보았습니다.
-https://www.yna.co.kr/view/AKR20261218163200008
+**카카오뱅크·신용보증기금, 중소기업·소상공인 대상 200억 원 규모 대출 협약**
+카카오뱅크가 신용보증기금과 업무협약을 맺고 중소기업 및 개인사업자를 위해 200억 원 규모의 대출 공급에 나섭니다. 이번 협약을 통해 자금난을 겪는 소상공인의 금융 지원이 강화될 전망입니다.
+https://www.yna.co.kr/view/AKR20261222087900002
 
-**국내 AI 가전 시장 고객 선호도 1위는 LG전자**
-인공지능(AI) 기술이 탑재된 가전제품이 시장의 주류로 자리 잡은 가운데 고객 선호도 조사에서 LG전자가 가장 높은 점수를 얻었습니다. 연령대 및 가구 구성 형태에 따라 브랜드별 선호 양상이 다르게 나타났습니다.
-https://www.yna.co.kr/view/AKR20261218145500003
+**정부, 전국민 산재보험 단계적 확대…5인 미만 사업장 사각지대 해소 추진**
+정부가 노동시장 이중구조를 개선하기 위해 산재보험의 당연가입 적용 대상을 단계적으로 확대하기로 했습니다. 특히 5인 미만 사업장 등 기존의 산재보험 사각지대를 적극적으로 해소할 방침입니다.
+https://www.yna.co.kr/view/AKR20261222076800530
 
 ## 🌍 국제
 
-**AI 활용 사이버 공격 4개월 새 91배 급증…글로벌 기업 비상**
-인공지능을 악용한 사이버 공격이 불과 4개월 만에 91배로 폭증하면서 글로벌 기업 경영진의 우려가 커지고 있습니다. IT 부서를 넘어 최고경영자(CEO)와 이사회 차원의 보안 대책 마련이 시급한 과제로 떠올랐습니다.
-https://www.yna.co.kr/view/AKR20261220007800072
+**중국 이롄훙 전 저장성 당서기, 부패 혐의로 당적 및 공직 박탈**
+중국 장시성과 저장성의 1인자인 당서기를 지낸 이롄훙이 부패 혐의로 공산당 당적과 모든 공직을 박탈당했습니다. 중국 당국은 반부패 감찰 조사를 강화하며 고위직에 대한 사정을 이어가고 있습니다.
+https://www.yna.co.kr/view/AKR20261222085200089
 
-**생산 중단된 테슬라 사이버트럭, 중고가 21% 역주행 상승**
-생산 종료가 결정된 테슬라의 전기 픽업트럭 사이버트럭의 중고 시장 거래 가격이 신차 가격을 넘어섰습니다. 희소성이 강조되면서 중고 시세가 신차 대비 평균 21% 상승한 것으로 조사되었습니다.
-https://www.yna.co.kr/view/AKR20261220007700091
+**일본, 안보 중요 시설 주변 부동산 거래 중국인 비율 최다…허가제로 전환**
+일본 안보상 중요한 주요 시설 인근의 부동산을 매입한 외국인 중 중국 국적자가 가장 많은 것으로 나타났습니다. 일본 정부는 안보 우려를 이유로 관련 토지 및 건물 거래 규제를 사전 허가제로 강화하기로 했습니다.
+https://www.yna.co.kr/view/AKR20261222083700073
 
-**호르무즈 해협 물류 차질…두바이, 성탄트리 항공 공수 작전**
-중동 정세 불안으로 호르무즈 해협의 해상 물류가 차질을 빚으면서 아랍에미리트 두바이 기업들이 연말 물품 수급에 어려움을 겪고 있습니다. 이에 일부 기업들은 성탄절 트리를 항공편으로 긴급 공수하는 등 비상 대응에 나섰습니다.
-https://www.yna.co.kr/view/AKR20261220006600009
+**중국 AI 기업 딥시크, 일반 사용자 서비스 유료화 전환 추진**
+내년 중국 증시 상장을 추진 중인 대표 AI 업체 딥시크가 일반 사용자 대상 서비스를 유료화할 계획입니다. 수익성 개선과 인프라 확충을 위해 본격적인 수익화 모델 도입에 나선 것으로 풀이됩니다.
+https://www.yna.co.kr/view/AKR20261222085000083
 
-**앤트로픽, 중국 AI 기업의 자사 모델 무단 도용 차단**
-AI 스타트업 앤트로픽이 자사 모델 '클로드'의 기술을 무단으로 도용하려는 중국 측 접근을 차단하고 나섰습니다. 미국 AI 기업과 중국 간 기술 격차가 6~12개월 수준으로 줄어들면서 무단 복제 행위에 대한 경계가 더욱 강화되었습니다.
-https://www.yna.co.kr/view/AKR20261220003100091
+**말레이시아 통합정부 핵심 동맹 국민전선, 정부 지지 전격 철회**
+말레이시아 통합정부의 핵심 축이었던 보수 성향의 국민전선(BN)이 현 정부에 대한 지지를 전격 철회했습니다. 이에 따라 말레이시아 정국이 다시 극심한 정치적 불확실성에 휩싸이게 됐습니다.
+https://www.yna.co.kr/view/AKR20261222083000104
 
-**미 정보당국 "세르비아 방산공장 폭발 배후는 러시아 군정보국"**
-세르비아의 주요 방위산업 공장에서 일어난 대형 폭발 사건의 배후로 미국 정보당국이 러시아 연방군 참모본부 정보총국(GRU)을 지목했습니다. 해당 공장은 우크라이나에 물자를 공급하던 주요 시설로 알려졌습니다.
-https://www.yna.co.kr/view/AKR20261220006800009
+**일본 기업들, 심각한 구인난에 단시간 비정규직도 정규직으로 전환**
+일본의 레스토랑 체인 등 서비스업 기업들이 일손 부족에 대응하기 위해 단시간 근무 비정규직 사원을 정규직으로 전환하고 있습니다. 인력 확보를 위한 일본 기업들의 파격적인 대우 개선 조치가 잇따르고 있습니다.
+https://www.yna.co.kr/view/AKR20261222077900009
 
 ## 🏭 산업
 
-**과학계 덮친 논문 데이터 조작 의혹…국제학술지 조사 확대**
-국제 학술지에 발표된 다수의 논문에서 실제 실험 데이터 대신 컴퓨터 난수를 사용했다는 의혹이 제기되어 논란이 확산하고 있습니다. 노벨상 후보급 연구자 등이 포함되어 과학계 전반의 신뢰성에 큰 타격을 주고 있습니다.
-https://www.yna.co.kr/view/AKR20261218134900017
+**AI 기술 활용해 전 세계 식물의 탄소 흡수량 1시간 단위 정밀 추정**
+국내 연구진이 식물의 광합성에 따른 탄소 흡수량을 1시간 단위로 정밀하게 추정하는 인공지능(AI) 기술을 개발했습니다. 글로벌 기후변화 대응과 탄소 배출량 산정의 정확도를 대폭 높일 것으로 기대됩니다.
+https://www.yna.co.kr/view/AKR20261222087600057
 
-**김해공항, 만성 주차난 해소 위해 주차대행 서비스 도입**
-한국공항공사 김해공항이 주차장 만차 문제를 완화하기 위해 주차대행 서비스를 도입 운영합니다. 이번 서비스 도입을 통해 약 1,075면의 주차 공간을 추가로 확충하는 효과가 기대됩니다.
-https://www.yna.co.kr/view/AKR20261218104000051
+**롯데관광개발, 중국 센츄리 크루즈와 4년 연속 국내 독점 판매 계약**
+롯데관광개발이 중국 센츄리 크루즈사와 국내 단독 총판 계약을 연장했습니다. 이번 계약에 따라 내년에도 장강삼협 리버크루즈 여행 상품을 국내에서 독점 운영하게 됩니다.
+https://www.yna.co.kr/view/AKR20261222089600030
 
-**경남 남해군, 내년부터 택시 기본요금 5,500원으로 인상**
-경남 남해군이 내년 1월 1일부터 택시 기본요금을 기존 4,700원에서 5,500원으로 800원 인상합니다. 인건비 상승과 운송 원가 증가에 따른 결정으로 파악되었습니다.
-https://www.yna.co.kr/view/AKR20261218105700052
+**HR테크 플랫폼 웍스피어, 신임 대표에 송미선 전 하나투어 대표 내정**
+HR테크 플랫폼 기업 웍스피어가 송미선 전 하나투어 대표이사를 신임 대표이사로 내정했습니다. 송 내정자의 전문성을 바탕으로 플랫폼 사업 확장과 경쟁력 강화에 나설 방침입니다.
+https://www.yna.co.kr/view/AKR20261222090900003
 
-**이마트24 '올라잇택배' 이용 38% 증가…할인 쿠폰 프로모션**
-이마트24가 선보인 택배 서비스 '올라잇택배'의 출시 2주 차 이용 건수가 1주 차 대비 38% 증가했습니다. 이마트24는 고객 수요에 맞춰 내년 2월까지 할인 쿠폰 증정 행사를 이어갑니다.
-https://www.yna.co.kr/view/AKR20261220011800030
+**진안로컬푸드 전주호성점 신축 개장…전 품목 할인 행사 진행**
+전북 진안군이 조성한 로컬푸드 전주호성점 신축 매장이 23일 정식 개장합니다. 개장을 기념해 농축산물 전 품목에 대한 20% 할인 등 다양한 이벤트가 실시됩니다.
+https://www.yna.co.kr/view/AKR20261222091700055
 
-**롯데하이마트, 공정위 공정거래 자율준수 평가 A등급 획득**
-롯데하이마트가 공정거래위원회가 주관하는 공정거래 자율준수 프로그램(CP) 등급 평가에서 A등급을 받았습니다. 내부 준법경영 시스템 구축 및 공정거래 법규 준수 노력을 유관 기관으로부터 인정받았습니다.
-https://www.yna.co.kr/view/AKR20261218151700030
+**전주시의회, 지역 상권 상생 및 직업교육 훈련 조례안 가결**
+전라북도 전주시의회가 제436회 정례회에서 지역상권 발전과 시민 고용안정을 위한 조례안 2건을 통과시켰습니다. 이를 통해 지역 경제 활성화와 취업 지원 기반이 한층 강화될 전망입니다.
+https://www.yna.co.kr/view/AKR20261222089200055
 
 ## ⚖️ 사회
 
-**광주∼강진 고속도로 24일 개통…이동시간 31분으로 단축**
-광주광역시와 전남 강진군을 잇는 고속도로가 오는 24일 공식 개통되어 양 지역 간 이동시간이 31분으로 대폭 줄어듭니다. 각 나들목이 주요 남도 관광지와 연결되어 지역 관광 활성화에 이바지할 전망입니다.
-https://www.yna.co.kr/view/AKR20261218103400054
+**광주역 철도 2.1km 구간 지하화…AI·복합산업 공간으로 개발**
+광주역 일대 철도 지하화 사업이 국가 종합계획에 최종 반영되었습니다. 단절되었던 원도심 철길 부지는 인공지능(AI) 산업 및 업무·상업 시설이 들어서는 복합 공간으로 탈바꿈할 예정입니다.
+https://www.yna.co.kr/view/AKR20261222091300054
 
-**'강원생활도민' 가입자 14만5천명 돌파…지역소멸 대응 성과**
-인구 감소와 지역소멸에 대응하고자 도입된 '강원생활도민' 제도의 가입자 수가 시행 600일 만에 14만 5천 명을 넘어섰습니다. 이는 강원도 전체 인구의 10%에 달하는 규모로 생활인구 확대에 기여하고 있습니다.
-https://www.yna.co.kr/view/AKR20261218158800062
+**군산해경 직원들, 월급 500원씩 모아 취약계층에 1천만 원 기부**
+전북 군산해양경찰서 직원들이 매달 급여에서 500원씩 적립한 기금으로 1천만 원을 마련해 지역 이웃들에게 전달했습니다. 직원들의 자발적인 참여로 모인 기금은 연말 이웃사랑 실천에 활용되었습니다.
+https://www.yna.co.kr/view/AKR20261222091000055
 
-**창원시, 범죄 피해자·저소득층 대상 무료 법률상담 확대**
-경남 창원시가 내년 1월부터 시민들의 법률 문제 해소를 돕기 위한 무료 법률상담 서비스를 대폭 확대합니다. 범죄 피해자와 저소득층 등 취약계층을 우선 지원하여 법률 복지를 강화할 예정입니다.
-https://www.yna.co.kr/view/AKR20261218093900052
-
-**익산 내화재 생산공장 화재…인명피해 없이 진화**
-전북 익산시 낭산면에 위치한 내화재 생산공장에서 화재가 발생했으나 출동한 소방대원에 의해 인명피해 없이 진화되었습니다. 소방당국과 경찰은 정확한 화재 원인과 피해 규모를 조사 중입니다.
-https://www.yna.co.kr/view/AKR20261220011900055
-
-**가평 도로에서 추월 시도 승용차 가로수 충돌…2명 중경상**
-경기 가평군 가평읍의 도로 커브길에서 승용차가 앞선 차량을 추월하려다 가로수를 받고 전도되는 사고가 났습니다. 이 사고로 차량에 타고 있던 2명이 중경상을 입고 병원으로 이송되었습니다.
-https://www.yna.co.kr/view/AKR20261220011000060
+**강원특별자치도, 2급 지방이사관 승진 등 인사 발표**
+강원특별자치도가 2급 지방이사관 승진을 포함한 주요 직급 승진 및 전보 인사를 실시했습니다.
+https://www.yna.co.kr/view/AKR20261222093000062
 
 ## 🎭 문화
 
-**전국 주요 공연장 제야음악회 잇따라 매진**
-한 해의 마지막 밤을 공연장에서 맞이하려는 관객들이 몰리면서 주요 공연장의 제야음악회가 연속 매진을 기록하고 있습니다. 다양한 클래식과 국악 공연이 새해 맞이 무대를 채울 예정입니다.
-https://www.yna.co.kr/view/AKR20261220011200005
+**한화리조트 거제 벨버디어, 아워홈 뷔페 '다이브' 정식 오픈**
+한화호텔앤드리조트가 경남 거제에 위치한 한화리조트 거제 벨버디어에 아워홈의 신규 뷔페 브랜드 '다이브'를 오픈했습니다. 방문객들에게 한층 다채로운 미식 경험을 제공할 예정입니다.
+https://www.yna.co.kr/view/AKR20261222088800030
 
-**문화계 전반으로 확대되는 AI 파도…창작 영역 재정의**
-음악 차트 1위 곡 제작부터 영상 연출까지 인공지능(AI) 기술 적용이 확산하면서 창작 분야의 통념이 깨지고 있습니다. 예술계 내부에서는 AI 활용에 따른 정체성 및 저작권에 대한 논의가 활발히 이뤄지고 있습니다.
-https://www.yna.co.kr/view/AKR20261215043500005
+**성인 발달장애인 5인의 솔직한 직장생활 이야기 담은 에세이 출간**
+도서출판 피치마켓이 성인 발달장애인 5명이 사회생활과 직장 업무를 수행하며 느낀 소회를 담은 에세이집 '출근은 했고요, 할 말은 많습니다'를 발간했습니다. 장애인의 사회 참여 경험과 당당한 일상이 솔직하게 담겼습니다.
+https://www.yna.co.kr/view/AKR20261222085600371
 
-**드라마 완성도 이끄는 아역 배우들의 뛰어난 연기력 호평**
-최근 방영 중인 주요 드라마에서 아역 배우들의 호연이 극의 몰입도를 끌어올리며 시청자들의 눈길을 끌고 있습니다. 섬세한 감정 표현으로 작품 전체의 감정선을 이끄는 핵심 역할을 하고 있습니다.
-https://www.yna.co.kr/view/AKR20261219058800005
+**여수시, 향일암 등 주요 명소 21곳서 새해맞이 일출제 개최**
+전남 여수시가 일출 명소인 향일암을 포함한 21개 지역에서 연말연시 일출제 행사를 엽니다. 2027년 1월 1일 자정에는 새해 시작을 알리는 불꽃쇼 등 다채로운 프로그램이 펼쳐집니다.
+https://www.yna.co.kr/view/AKR20261222089900054
 
-**세븐일레븐 '로스카츠산도', 샌드위치 카테고리 매출 1위**
-세븐일레븐이 출시한 '로스카츠산도'가 샌드위치 품목에서 매출 1위를 달성했습니다. 두툼한 돈가스 원육을 활용해 전문점 수준의 맛을 구현한 점이 흥행 원인으로 분석됩니다.
-https://www.yna.co.kr/view/AKR20261220010300030
+**주희춘 대표, 해방 후 80년 강진 지역사와 주민 삶 담은 도서 출간**
+강진일보 주희춘 대표가 해방 이후 80년에 걸친 전남 강진 지역의 역사적 변천과 주민들의 생활상을 기록한 책을 출간했습니다. 지역사 연구와 보존에 귀중한 자료가 될 것으로 평가받습니다.
+https://www.yna.co.kr/view/AKR20261222086500054
+
+**완주 삼례문화예술촌, 대형 트리와 경관 조명 더한 성탄 축제 개최**
+전북 완주군 삼례문화예술촌에서 연말을 맞이해 '빛나는 크리스마스' 축제가 열립니다. 대형 성탄 트리와 아기자기한 조명 연출로 방문객들에게 연말 휴식과 즐거움을 선사합니다.
+https://www.yna.co.kr/view/AKR20261222085800055
 
 ## 🇺🇸 미국경제
 
-**뉴욕증시, 기술주 저가 매수세에 반등…산타 랠리 기대감**
-뉴욕증시가 기술주 중심의 강력한 저가 매수세 유입에 힘입어 사흘 연속 상승세를 나타냈습니다. 시장 참가자들은 연말 산타 랠리에 대한 기대 속에서 향후 발표될 PCE 인플레이션 지표를 주시하고 있습니다.
-https://news.google.com/rss/articles/CBMibEFVX3lxTE51OXFEMEJzV25CMWg1UTJ5U0lQMEdHRjhSMUxjUjRYaUdBRDkxQzhob0lVOWNYWDJDek5zYlI2SlJyYnJEaWFrejJkRDdhdG1XeWxQT0NJa0xjUXNWOHNoSU1KbW10TWpGTUFoOQ?oc=5
+**뉴욕증시, 기술주 강세 속에 나흘 연속 상승세 이어가**
+뉴욕증시의 주요 지수가 기술주 호조에 힘입어 4거래일 연속 상승을 기록했습니다. S&P500 지수를 비롯한 주요 지수가 일제히 오르며 연말 '산타 랠리'에 대한 시장의 기대감이 커지고 있습니다.
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obzZ5azdqSGh0bjd0aGZLUUJsUThYWG1Gb1MzN0w4N1ZLelFMNTBLeXNoeWZ6RWRtSk5DYy10TnBoYTZQQmQ2VXh4dUVTMmxKWEpYdGJNQjRObjDSAWBBVV95cUxQaXdfRTFxdVVoLUZyMlVYRHpUQWVTNzEwNTl1NjhqbDZxQUF2S1BuQ21Oald0U3luQTJhMDhkZ1N3T1BRenNvMEUwNjA4UGZDYWEtcmdmNHM1OFpMdWMyb2Q?oc=5
 
-**미 연준 기준금리 동결…트럼프, 파월 연준 의장 공개 비판**
-미국 연방준비제도(Fed)가 기준금리를 동결하자 도널드 트럼프 전 대통령이 제롬 파월 연준 의장을 향해 강한 비판을 쏟아냈습니다. 트럼프 측은 금리 인하를 통해 국가채무 이자 부담을 줄여야 한다고 주장했습니다.
-https://news.google.com/rss/articles/CBMie0FVX3lxTE9sU1JtbHpMdUFTQkxSSlR6NjNTQ0ttZ3U5NE1KOHZidmF5LThvb0NwdGs0aHlSLVBEZWVkTXd5UGtJb2FvbDBjQnFCUi1XQi03V1lfQlE5RlJYbFpxOGVOMzNxZy04ZW9ETmxIRm9yekdVclRrc0REdnI1RQ?oc=5
+**미 연준 포워드 가이던스 축소 시 글로벌 채권시장 파장 전망**
+미국 연방준비제도가 향후 통화정책 안내(포워드 가이던스)를 축소할 경우 글로벌 채권시장에 미칠 파장이 주목받고 있습니다. 금리 변동성 확대와 함께 글로벌 금융여건에 변화를 가져올 수 있다는 분석이 나옵니다.
+https://news.google.com/rss/articles/CBMicEFVX3lxTE5uNVBOYVRieGN3RHRMYm9udHdueFhZbFRNZE1NTnBWNUVhbTF2Q0NrTGJ0Q3M5MHlZeVJhbk12V2JWTVJtOVFWVXBMOVU5LVBHYmt5QkZyS0J3Y01ibWRxS3dSUjVXdU96MDdnamN5aGw?oc=5
 
-**미 연준 고위 인사, 인플레이션 심리 고착화 경고**
-연방준비제도 고위 관계자들이 인플레이션 기대심리가 고착화될 수 있음을 지적하며 주의를 당부했습니다. 물가 안정 목표를 달성할 때까지 당분간 긴축적 금융 환경 유지가 필요하다는 입장입니다.
-https://news.google.com/rss/articles/CBMickFVX3lxTE1xNm1JNGJaSWFwNHZfMUR3d3FLZkl0RVFRcXV3MlhncUZmZzFaX3VnWG5CRUdWUlQ5cHAyUE01cXl3WDFiNTV3VWwySGp4Z0dMd2ZPN1hkYzRENEowTkZicncwbHFqMmV1YnAtX3JUM2tqUdIBdkFVX3lxTFBpOFNVNi1ZM01TTEpOQjNZeWtPMEZrYldJLUZUNkpDQzl1MVJTbXBrZk5QLWN6YmZtbTB3dW5CS0NUNGVlQ2RKRUNrZmpmSDd2MGctb2lBUEgzYTFJNEtMMG03cU1FUmI5XzZIaVAxeWdiaERTSnc?oc=5
-
-**AI가 물가에 미치는 영향을 둘러싼 연준과 백악관의 시각차**
-인공지능(AI) 기술 도입이 물가 상승 및 생산성에 미치는 시각을 두고 연준과 백악관 사이에 견해차가 드러나고 있습니다. 분석 방향에 따라 향후 긴축 기조 및 수출 환경에 다각적인 영향이 미칠 수 있습니다.
-https://news.google.com/rss/articles/CBMickFVX3lxTE44Rlg5RWlaY0pXTmFmMmZGTW1IU2ppRjNHNWw0LTl4bW5SQVVwXzdyeHpmdl9CUjRxaUdIT3pvRzhjWkloN25BVllrdU0wZi1jZnJJZGRqNERublA5MmwzZlNYeHgtcEtuSzdMVENwZWVxd9IBdkFVX3lxTFBZU3c5eDlQYTNPWlNqNUdBbEVZZGRiMkNYOVBOUURGbmd6ckxwWEpJWUVoZ3pmSDFyUHhVdjdqQnQ5RmotS1Z6SElUNk5sOHlzLWVibFVTY2psSDBCSnlBbE5waWlUQ0o2Z3M4SnV2S2lZU01tMkE?oc=5
+**미국 금융여건 여전히 완화적…연준의 긴축 기조 유지 가능성**
+미국 시장의 전반적인 금융 여건이 통화 당국의 긴축에도 불구하고 여전히 완화적인 수준을 유지하고 있는 것으로 분석됐습니다. 이에 따라 연준의 긴축 기조가 시장 기대보다 길어질 수 있다는 지적이 제기됩니다.
+https://news.google.com/rss/articles/CBMickFVX3lxTFBLYlpWWTRPdHlpci1OX3lSS0hiM1JOeG5LQ0hSOUVjbm5NdHR0TDF0UWVXUUYyYXotN3lNUGgycTNjYTZsT0FoUGpIbGtRLXlCTy11UDdwZmJ0ODdvaHZJYmh0T0pSRmpzcnBnak11NHE5QQ?oc=5
 
 ## 🏠 부동산
 
-**LH, 2030년까지 전세임대 19만1천 호 공급 대책 발표**
-LH(한국토지주택공사)가 청년 및 저소득층의 주거 안정을 위해 2030년까지 전세임대주택 19만 1천 호를 공급하기로 했습니다. 이와 관련해 정부는 실효성 있는 실행 계획 조성을 주문했습니다.
-https://news.google.com/rss/articles/CBMia0FVX3lxTE5rR3owUmY2MFhUbU03alktMzRXb2JkMGhqUXpGVjNweUZXNUFGOEhIdnE2aGJsN2s2NVBKLXdVYlVTWUlkRUs3Qnl5VTA2ZGtBU0gxcGVzSjVWVzFLdkpOaEJsd0pWT2dIU3ln?oc=5
+**서울 송파미성아파트, 재건축 통합심의 조건부 의결…768세대로 재건축**
+서울 송파구 미성아파트가 재건축 통합심의에서 조건부 가결을 받아 768세대 규모의 신축 단지로 탈바꿈합니다. 서울시의 통합심의 통과로 사업 추진에 속도가 붙을 전망입니다.
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RVnRHR3RiaU52YmhkQkNOYnJxd0FvaFZheTRDR3VPNE81YkhmSTI4RzdYWlVzd2w4NVhLNjNkNE13Q1cyU1FpelNWUFg4dzBKTkdhOTlld0c3RDRYNk05ZGJNOHh6TGQx?oc=5
 
-**전세대출 금리 인상에 이자 부담 가중…전세 거래 급감**
-올해 전세자금대출 금리가 오르면서 차주들의 이자 부담이 대폭 늘어났습니다. 이로 인해 전세 거래량은 급감한 반면 월세 비중은 51.0%까지 높아져 서민들의 주거비 부담이 늘고 있습니다.
-https://news.google.com/rss/articles/CBMibEFVX3lxTFBaUGQ0YWZUSHJZZGZTcXJnd1FIYjhTUDJfdHVVYkhWTXMwbFg2ZWV3Mm85WUhDOGhuRXE4RmhHLUNKbEVOOFhQaUYyWmw4akxlVVJnZHBuSGZzWl9KWUFxNi1GUmVtUkhZWjBNZQ?oc=5
+**실거주 의무 및 대출 규제 강화로 갭투자자 대출 연장 차단 우려**
+내년부터 자가주택을 임대하고 타인 주택에 전세로 거주하는 가구에 대한 대출 연장 규제가 엄격해질 수 있다는 관측이 나옵니다. 금융당국의 대출 관리 기조에 따라 일부 실거주 겸 투자 수요의 차입금 상환 부담이 높아질 우려가 있습니다.
+https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rZGtUS3ZYYUFTRmVBTllSWm9qM1VPOGNLODZqNEZPMGtKN1ZGWkZ5SzVORFJmVlZLUEdmb3RNVG1LY1N5a21qbExnMHJUYWhyODlNMGZlUmRmclpOT1hEQTFRQ0c?oc=5
 
-**여의도 재건축 사업 속도…대형 건설사 수주전 관심**
-여의도 진주·삼부·광장 등 주요 재건축 아파트 단지들이 정비사업 추진에 속도를 내고 있습니다. 현대건설, GS건설 등 주요 대형 건설사들이 사업 수주를 위해 높은 관심을 보이고 있습니다.
-https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TRGxZczlOcC0tQ28wMTE0Y0hEempYNElmWWl6cGJ4WjAyS0xPdFNPMnpONlp6RGxzbkJaT3ZjdXFlN2o5bUd1OWoxZS1SVTFxRWJmaEpMT3hxcjZabl9TVnp3bw?oc=5
+**비수도권 집값 약세 속 전세 선호 줄고 월세 전환 가속화**
+비수도권 주택 시장에서 매매가 약세가 지속되면서 전세 계약 비중이 줄고 월세 선호 현상이 짙어지고 있습니다. 집주인은 이자 부담 경감을, 세입자는 보증금 미반환 위험 회피를 원해 월세 거래가 늘고 있습니다.
+https://news.google.com/rss/articles/CBMic0FVX3lxTE9vTHFNQzBlWDIxdFFWbmEwdEQwVHlMRkRaUktRdDgwczFaRFlzazlSVTA1bW1HaWUyeUpYMzRia3dDMmh3VHNzeUxjZ09uOHdNTXgwUkxIMnQzM1ZJRzlmSi05eEZsWDV0VFhVYV91OHRlNmc?oc=5
 
-**재초환 부과 초읽기에 재건축 '고급화' 전략으로 전환**
-재건축 초과이익 환수제 부과를 앞두고 재건축 조합들이 세대수 확장 대신 고급화 전략을 선택하고 있습니다. 이에 따라 신규 주택 공급 물량이 줄어들 수 있다는 우려가 나옵니다.
-https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DaFZiSE9oWExRN1FqVnBlSWRyaTBZN0d3UTRMV2hGZDB6OWd4czhXeVpWWWpUb0dnSFJSdmEzbWo1Yzl0bk5wajZ5dnlYWTJFMU5ZRGN1Qi1KWHM0N2RhRNIBeEFVX3lxTFBvSV9NNFJCUldNa2ZxSU9Wd1NBT1pFNEF1RUVMa1BaY0QwUEVNUTNGMEh3R1R6TzNSYkpzRDhTUElrV2paWjNRRHJfazFoNWRvNnBVS3ZoRllXdGJoTnRScm1sclpDOWc0MGUxbjNzZ282YjFWV093eA?oc=5
+**서울 아파트 매매량 27% 급감…전세 거래량도 큰 폭 감소**
+대출 규제 및 고금리 여파로 서울 아파트 매매 거래량이 크게 줄어든 것으로 나타났습니다. 전세 시장 또한 물량 부족 및 월세 전환 증가 영향으로 1년 전에 비해 거래량이 약 40% 감소했습니다.
+https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsVS0yZlYycVR5cGQ1TWlvME11dG9Fd3ZlLUh6c3VTY3M3TjU5a0FkX2NndzE1dTd1THR4WVlOX2hXQV9ZcFZ6dlltczVxbDlRQ1N5UlQ4UHNZVGlWektKam1uaHHSAWhBVV95cUxQdHdOSU1tNEVTMFRXMHUtTUZtMmRyNDVlb1BnTzk1dkdxNGVWWUY5WWo1UWtjQUdjU3VMZ3h6MllwbmRldVA4MXdzTllTdU1teHF0YjdiSW4zWnNDUDh6eDRmTmgtTVZ0TQ?oc=5
 
-**창원시, 재개발·재건축 점검 강화로 사업 비리 방지**
-경남 창원시가 정비사업의 투명성을 높이기 위해 재개발·재건축 사업장에 대한 점검 및 감독을 한층 강화합니다. 조합 운영상 비리를 예방하고 신속한 사업 추진을 지원한다는 방침입니다.
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tTDdxcUplX3UtaEd6dVJpeTRuaExYWUpaaEF2NnVkS3phRVh5Mkpkb3dPRjJoNjUtZDJvYXRNcXhHSjBZTEEyTXEzQno5XzYzdWxCMlB3YkRSME0?oc=5
+**고양 일산 1기 신도시 재건축 물량 3만 1천 호로 대폭 확대**
+내년부터 경기 고양시 일산 신도시의 재건축 정비물량이 총 3만 1천 호로 늘어납니다. 이는 1기 신도시 가운데 최대 규모로, 서구 및 동구 일대의 주거환경 개선 사업이 본격 착수될 예정입니다.
+https://news.google.com/rss/articles/CBMiakFVX3lxTE9UR3FTOUh3amxBUWNsTUpQOWgtSGc1WjJ0Uk1rWlV4ckxhMVJ1eVVabi1JRW9ucTlublExd0JQWUtVMzQ5dS15cDFLTUs0bHdSQjJRcTlOczBkN3NwX1dremVZM1ZZQ29QNUE?oc=5
 
 ---
 연합뉴스 RSS 기반 · 자동 생성 브리핑
