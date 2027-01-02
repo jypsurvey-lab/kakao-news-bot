@@ -1,164 +1,156 @@
-# ☀️ 아침 뉴스 브리핑 — 2027년 01월 01일
+# ☀️ 아침 뉴스 브리핑 — 2027년 01월 02일
 
 ## 📌 종합
 
-**북한, 김정은 참석 속 대규모 신년 경축 행사 개최**
-북한이 평양 5월1일경기장에서 김정은 국무위원장이 참석한 가운데 대규모 신년 경축 행사를 열었습니다. 이번 행사에는 김주애도 관람석 중앙에 함께 자리하며 내부 결속을 다졌습니다.
-https://www.yna.co.kr/view/AKR20270101031500504
+**트럼프 미국 대통령, 이란 추가 공격 가능성 경고**
+도널드 트럼프 미국 대통령이 이란에 대한 공습이 끝나려면 멀었다고 밝히며 필요시 B-2 폭격기 투입 및 곡괭이산 타격 가능성을 언급했습니다. 한편 사우디아라비아는 이란이 발사한 탄도미사일 5발을 성공적으로 요격했다고 발표했습니다.
+https://www.yna.co.kr/view/AKR20270102034300071
 
-**시진핑 중국 주석, 김정은 위원장에 연하장 전달**
-시진핑 중국 국가주석 부부가 김정은 북한 국무위원장에게 새해 연하장을 보냈다고 북한 매체가 보도했습니다. 보도는 예년과 마찬가지로 상세 내용이나 신서 명의 언급 없이 간략하게 전달되었습니다.
-https://www.yna.co.kr/view/AKR20270101034000504
+**구글, 국내 게임 내 외부결제 링크 허용…중소 게임사 부담 줄까**
+구글이 국내에서도 게임 내 외부 결제 링크를 허용했으나, 중소 게임사가 아이템 가격을 낮출 여력은 크지 않을 것이라는 관측이 나옵니다. 앱마켓 수수료 감면 효과와 실제 게임 이용자 혜택 간의 간극에 대해 관심이 쏠리고 있습니다.
+https://www.yna.co.kr/view/AKR20261231138200017
 
-**제주 한림항 어선 화재 발생…대응 1단계 발령**
-1일 오전 제주시 한림항에 정박해 있던 어선 2척에서 화재가 발생해 소방당국이 진화 작업에 나섰습니다. 당국은 대응 1단계를 발령하고 불길을 잡는 한편 정확한 화재 원인을 조사 중입니다.
-https://www.yna.co.kr/view/AKR20270101034400056
+**부산공동어시장, 정미년 새해 첫 경매 개최**
+국내 최대 규모의 산지 어시장인 부산공동어시장에서 정미년 새해 첫 경매가 열렸습니다. 어시장 관계자들과 어업인들은 조업 안전과 더불어 수산물의 안정적인 공급을 다짐했습니다.
+https://www.yna.co.kr/view/AKR20261231113751051
 
-**울릉도·독도 대설경보 및 백령도·대청도 강풍주의보 발효**
-기상청이 1일 오전을 기해 울릉도와 독도 지역에 대설경보를, 백령도와 대청도에는 강풍주의보를 발효했습니다. 이와 함께 서해와 동해 일부 해상에는 풍랑주의보가 내려져 안전 관리가 요구됩니다.
-https://www.yna.co.kr/view/AKR20270101034800527
+**국민건강보험공단, 건보 지속가능성 및 특사경 도입 추진**
+강청희 국민건강보험공단 이사장이 신년사를 통해 건강보험의 지속 가능성 확보를 위한 안정적 국고 지원 체계 마련을 강조했습니다. 이와 함께 불법 개설 기관 단속을 위한 특별사법경찰(특사경) 도입 준비에 만전을 기하겠다고 밝혔습니다.
+https://www.yna.co.kr/view/AKR20270102033300530
 
-**K리그1 대전하나시티즌, 미드필더 문민서 영입**
-프로축구 K리그1 대전하나시티즌이 광주FC에서 활약했던 미드필더 문민서를 영입했습니다. 대전은 이번 영입을 통해 중원 전력을 한층 더 보강하게 되었습니다.
-https://www.yna.co.kr/view/AKR20270101034700007
+**HL안양, 아시아리그 5위 난조에 선수단 재정비**
+2026-2027 아시아리그 아이스하키 정규리그에서 5위로 처진 HL 안양이 선수단 로스터 조정을 단행합니다. 선수단 재정비를 마치고 리그 후반기 반등을 목표로 전열을 가다듬고 있습니다.
+https://www.yna.co.kr/view/AKR20270102034700007
 
 ## 💰 경제
 
-**작년 한국 수출 1조1천931억달러 기록…역대 최대 실적**
-지난해 한국의 연간 수출액이 1조2천억달러에 육박하며 역대 최대 실적을 달성했습니다. 반도체 등 주력 품목의 호조에 힘입어 세계 수출 순위 4위를 기록할 것으로 전망됩니다.
-https://www.yna.co.kr/view/AKR20270101023952003
+**국내 바이오 기업, JP모건 헬스케어 컨퍼런스 출격**
+국내 주요 제약·바이오 기업들이 새해를 맞아 글로벌 사업 확대를 목표로 대외 행보에 나섭니다. 세계 최대 제약·바이오 투자 행사인 JP모건 헬스케어 컨퍼런스에 참석해 글로벌 파트너십 구축 및 기술 수출을 모색할 예정입니다.
+https://www.yna.co.kr/view/AKR20261231085600017
 
-**최태원 SK 회장 "AI 경쟁력 바탕으로 성장 이끌어야"**
-최태원 SK그룹 회장이 신년사를 통해 메모리 반도체 경쟁력을 바탕으로 AI 인프라 사업을 강화하겠다는 구상을 밝혔습니다. AI 시대를 맞아 그룹 차원의 선제적이고 적극적인 시장 대응을 당부했습니다.
-https://www.yna.co.kr/view/AKR20270101028900003
+**국내 코인마켓 거래소 다수 '개점휴업' 상태**
+국내 코인마켓 거래소 11곳 중 6곳이 하루 거래량 '0'을 기록하며 사실상 영업 중단 상태에 빠진 것으로 나타났습니다. 가상자산 시장의 거래 침체와 특정 대형 거래소 쏠림 현상이 원인으로 분석됩니다.
+https://www.yna.co.kr/view/AKR20270101059600002
 
-**박홍근 기획예산처 장관 "양극화 완화와 민생 안정에 집중"**
-박홍근 기획예산처 장관은 새해를 맞아 양극화 완화와 국민 삶의 질 향상을 최우선 과제로 제시했습니다. 민생 문제를 뒷전에 두지 않고 정부 역량을 집중하겠다고 밝혔습니다.
-https://www.yna.co.kr/view/AKR20270101034200002
+**호남권 반도체 국가산단에 44만평 규모 배후도시 구상**
+호남권 반도체 첨단 국가산업단지 내부에 대규모 배후도시를 조성하는 방안이 추진됩니다. 주거·교육·상업·업무 기능을 종합적으로 갖춘 44만 평 규모의 배후단지로 구상되고 있습니다.
+https://www.yna.co.kr/view/AKR20261231122600054
 
-**노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임**
-노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장으로 취임했습니다. 노 사장은 전자·IT 산업의 지속적인 성장과 생태계 조성을 이끌 예정입니다.
-https://www.yna.co.kr/view/AKR20270101030600003
+**'나의 아저씨' OST 작곡가, 표절 제기 소송서 패소**
+드라마 '나의 아저씨' OST 수록곡 '어른'을 작곡한 박성일 씨가 다른 드라마 OST 작곡가를 상대로 제기한 표절 손해배상 청구 소송에서 패소했습니다. 법원은 두 곡 간의 실질적 유사성을 인정하기 어렵다고 판단했습니다.
+https://www.yna.co.kr/view/AKR20261231130200004
 
-**올해 국제유가 배럴당 82달러 하락 전망…공급과잉 예고**
-중동 산유국의 수출 회복과 전 세계 생산 증가로 올해 국제유가가 하락세를 보일 것이라는 전망이 나왔습니다. 수요 대비 공급 확대로 평균 유가는 배럴당 82달러 수준에 머물 것으로 예측됩니다.
-https://www.yna.co.kr/view/AKR20270101028100009
+**양평군, 지역화폐 '양평통보' 인센티브 11%로 인상**
+경기 양평군이 지역상권 활성화를 위해 카드형 지역화폐 '양평통보'의 충전 인센티브 지원율을 기존 8%에서 11%로 인상합니다. 인상된 혜택은 연중 상시 적용되어 지역 내 소비 촉진을 도모합니다.
+https://www.yna.co.kr/view/AKR20261231116400061
 
 ## 🌍 국제
 
-**유럽 증시, 2년 연속 미국 뉴욕 증시 수익률 상회**
-지난해 유럽 증시가 AI 테크주 비중이 낮아 기술주 변동성의 영향을 덜 받으며 미국 증시 성과를 앞섰습니다. 에너지 가격 상승과 지정학적 불안 속에서도 견조한 흐름을 유지했습니다.
-https://www.yna.co.kr/view/AKR20270101033500009
+**미국, 이란 재공습 단행…초대형 비핵폭탄 투하 및 명분 제시**
+미군이 이란에 대한 대대적인 재공습을 감행하며 '모든 폭탄의 어머니'로 불리는 초대형 비핵폭탄을 투하했습니다. 미 행정부는 이란의 미국 대통령 암살 공작 및 펜타닐의 화학무기화 시도를 공습 명분으로 내세웠습니다.
+https://www.yna.co.kr/view/AKR20270102031500075
 
-**미 월가, 올해 엔비디아 주가 반등 및 실적 전망 낙관**
-지난해 엔비디아 주가가 급락하며 고전했으나, 미국 월가에서는 올해 자사주 매입 확대 등을 바탕으로 반등할 것으로 내다봤습니다. 시장 전문가들은 여전히 성장 잠재력에 긍정적인 평가를 내리고 있습니다.
-https://www.yna.co.kr/view/AKR20270101033200009
+**이란 혁명수비대, 미·이스라엘에 맞서 반격 작전 선언**
+이란 이슬람혁명수비대(IRGC)가 미국과 이스라엘의 공습에 대응하는 반격 작전을 공식 개시했습니다. 이란 측은 해당 대응 작전명을 '명백한 승리'로 명명하며 강경한 대치 의지를 다졌습니다.
+https://www.yna.co.kr/view/AKR20270102032400099
 
-**중국, 금융 감독 법률 제정…해외 금융기관 규제 강화**
-중국 당국이 금융산업 전반에 대한 감독을 강화하고 시스템 리스크를 관리하기 위한 법적 기반을 마련했습니다. 이번 조치로 중국 내 활동하는 해외 금융기관에 대한 규제도 강화될 전망입니다.
-https://www.yna.co.kr/view/AKR20270101028600083
+**진보당, 미국의 이란 공습 규탄 및 청해부대 파병 재검토 촉구**
+진보당이 미국의 이란 공습 재개를 규탄하며 우리 정부에 청해부대 확대 배치 중단을 요구했습니다. 나아가 중동 지역의 군사적 긴장에 따른 한국군 파병 계획을 전면 재검토할 것을 촉구했습니다.
+https://www.yna.co.kr/view/AKR20270102032700001
 
-**대만 당국, 중국 강화 반간첩법 관련 자국민 주의 당부**
-중국이 간첩행위 적용 범위를 대폭 확대한 반간첩법 시행 규정을 마련하자 대만 당국이 경계감을 표했습니다. 단순한 자료 수집이나 일상적 활동도 안보 문제로 다뤄질 수 있다며 주의를 요구했습니다.
-https://www.yna.co.kr/view/AKR20270101032400083
-
-**다카이치 일본 총리 신년사 "국민 불안을 미래 희망으로"**
-다카이치 사나에 일본 총리가 신년사를 통해 국민적 불안 해소와 희망찬 미래 조성을 새해 국정 목표로 제시했습니다. 헌법 개정에 관한 직접적인 언급은 포함되지 않았습니다.
-https://www.yna.co.kr/view/AKR20270101027500073
+**일본 무역수지 6년 연속 적자 전망…경상수지는 최대 흑자 예상**
+일본의 무역수지가 6년 연속 적자를 기록할 것으로 전망되었으나, 경상수지는 사상 최대 흑자를 낼 것으로 분석되었습니다. 일본 경제 구조가 상품 수출 위주에서 해외 투자 수익 중심으로 전환된 점이 영향을 미친 것으로 풀이됩니다.
+https://www.yna.co.kr/view/AKR20270102031200073
 
 ## 🏭 산업
 
-**박정원 두산 회장 "적기 투자로 AI 시대 성장 기반 구축"**
-박정원 두산그룹 회장이 신년사에서 AI 시대에 맞춰 적기 투자와 차질 없는 사업 실행을 강조했습니다. 그룹의 핵심 경쟁력을 바탕으로 미래 성장 동력을 확실히 다지겠다는 방침입니다.
-https://www.yna.co.kr/view/AKR20270101031700003
+**산업통상자원부, 중동 정세 불안에 원유 수급 비상 점검**
+미국의 이란 공습으로 중동 위기가 고조됨에 따라 산업통상자원부가 원유 수급 및 가격 모니터링 강화에 나섰습니다. 정부는 상황 악화 시 비상 대응 매뉴얼에 따라 가능한 모든 수단을 동원해 에너지 수급을 안정시킬 방침입니다.
+https://www.yna.co.kr/view/AKR20270102031800003
 
-**산업연구원장 "올해 한국 경제 성장률 3.5% 전망"**
-권남훈 산업연구원장은 한국 경제가 올해 잠재성장률을 상회하는 3.5%의 성장세를 보일 것으로 전망했습니다. 다만 글로벌 AI 회의론 지속 여부가 산업계에 부담으로 작용할 수 있다고 지적했습니다.
-https://www.yna.co.kr/view/AKR20261231140900003
+**SK하이닉스 곽노정 CEO "AI 시대, 세상보다 빠르게 변화해야"**
+SK하이닉스 곽노정 대표이사(CEO)가 신년사에서 시장 불확실성 증가에 맞선 속도감 있는 변화를 강조했습니다. 인공지능 기술이 세상을 바꾸는 속도보다 빠르게 기업 체질과 역량을 변혁해야 한다고 당부했습니다.
+https://www.yna.co.kr/view/AKR20270102022600003
 
-**대한항공, 새해 첫 입국 승객 환영 행사 개최**
-대한항공이 새해 첫 자사 항공편으로 인천국제공항에 도착한 승객들을 위한 환영 행사를 진행했습니다. 기업 통합 이후 맞는 첫 새해로서 고객 중심 서비스 강화 의지를 다졌습니다.
-https://www.yna.co.kr/view/AKR20270101031900003
+**위성 직접 통신 서비스로 6G 시대 여는 스타링크**
+스마트폰이 지상 기지국을 거치지 않고 인공위성과 직접 연결되는 통신 기술이 가시화되고 있습니다. 스페이스X의 스타링크 등 위성 인터넷 사업자들의 기술 진보가 6G 시대의 도래를 앞당기고 있습니다.
+https://www.yna.co.kr/view/AKR20261231147000017
 
-**나명석 프랜차이즈협회장 "상생 및 윤리경영 정착 집중"**
-나명석 한국프랜차이즈산업협회장이 신년사를 통해 가맹본부와 점주 간 상생 노력을 강조했습니다. 윤리경영을 산업 전반의 기본 원칙으로 정착시키겠다고 약속했습니다.
-https://www.yna.co.kr/view/AKR20270101026600030
+**경남교육청, 초중고 연계 'AI·디지털 문해력 교육과정' 개발**
+경남도교육청이 초·중·고등학교 과정을 연결하는 '경남형 AI·디지털 문해력 교육과정'을 개발했습니다. 학년별 맞춤형 인공지능 교육을 통해 학생들의 디지털 소양과 활용 능력을 대폭 강화할 계획입니다.
+https://www.yna.co.kr/view/AKR20261231128700052
 
 ## ⚖️ 사회
 
-**한파와 눈발 속 전국 주요 해맞이 명소 인파 북적**
-새해 첫날 매서운 추위와 일부 지역의 눈발에도 불구하고 전국 해맞이 명소에 많은 인파가 몰렸습니다. 시민들은 새해 희망과 가족의 건강을 기원하며 첫 일출을 맞이했습니다.
-https://www.yna.co.kr/view/AKR20270101032800057
+**전북 지역 대설특보에 계량기 동파 및 시설 통제 발생**
+전북 순창에 19.4㎝의 눈이 내리는 등 도내 곳곳에 대설특보가 이어졌습니다. 인명 피해는 없었으나 상수도 계량기 동파와 일부 지역 정전이 발생했으며, 국립공원 탐방로와 여객선 항로 운항이 제한되었습니다.
+https://www.yna.co.kr/view/AKR20270102032100055
 
-**경북 울릉도·독도 대설경보…포항 등 일부 지역 건조주의보**
-기상청이 울릉도와 독도 지역에 대설경보를 발효하며 많은 눈에 대한 주의를 당부했습니다. 반면 경북 포항 등 일부 지역에는 건조주의보가 발효되어 화재 예방이 요구됩니다.
-https://www.yna.co.kr/view/AKR20270101034800527
+**용인시, 올해부터 혼인지원금 100만원 지급 및 출산지원 확대**
+경기 용인시가 신혼부부의 정착과 출산 장려를 위해 관내 혼인신고 부부에게 100만 원의 혼인지원금을 지급합니다. 더불어 임산부 지원 사업 등 관련 예산과 대상을 한층 확대해 시행합니다.
+https://www.yna.co.kr/view/AKR20261230037300061
 
-**인천 백령도·대청도 강풍주의보…서해 해상 풍랑주의보**
-인천 백령도와 대청도 지역에 강풍주의보가 발효되며 강한 바람이 불고 있습니다. 서해 등 일부 해상에는 풍랑주의보가 내려져 항해하는 선박의 안전관리가 필요합니다.
-https://www.yna.co.kr/view/AKR20270101034900527
+**순천 제강공장 화재 발생…인명피해 없이 진화**
+전남 순천시 해룡면에 위치한 제강공장에서 불이 나 소방 당국에 의해 진화되었습니다. 공장 내부 작업자들은 신속히 대피하여 다행히 인명 피해는 보고되지 않았습니다.
+https://www.yna.co.kr/view/AKR20270102033800054
 
-**전북 부안서 강풍 피해 발생…창고 지붕이 주택 대문 막아**
-전북 부안군 행안면의 한 주택에서 강풍으로 날아온 창고 지붕이 대문을 막았다는 신고가 접수됐습니다. 당국은 강풍에 따른 추가 안전사고 대비에 나섰습니다.
-https://www.yna.co.kr/view/AKR20270101032300055
-
-**제주 어촌마을 기름 유출 여파…해녀·어민 시름 깊어져**
-제주 해안가 어촌마을에 기름이 덮치면서 해녀와 어민들이 조업 중단 등 큰 어려움을 겪고 있습니다. 생계 수단을 잃은 주민들은 신속한 피해 복구와 지원을 호소하고 있습니다.
-https://www.yna.co.kr/view/AKR20270101033600056
+**충남 지역 한파주의보 발효…기온 급격히 하강**
+기상청이 충남 공주, 청양, 홍성 등지에 한파주의보를 발효했습니다. 찬 공기가 대거 유입되면서 기온이 크게 떨어질 것으로 예상되어 동파 예방과 건강관리에 주의가 요구됩니다.
+https://www.yna.co.kr/view/AKR20270102028700527
 
 ## 🎭 문화
 
-**방탄소년단(BTS), 새해 맞아 팬들에게 감사 인사 전해**
-그룹 방탄소년단이 새해를 맞아 팬 커뮤니티를 통해 감사 메시지를 남겼습니다. 멤버들은 올해 팬들과 함께 만들어갈 다양한 활동과 추억에 대한 기대감을 내비쳤습니다.
-https://www.yna.co.kr/view/AKR20270101031800005
+**피아니스트 임윤찬, 올해 세계 3대 오케스트라와 연쇄 협연**
+피아니스트 임윤찬이 세계 3대 교향악단으로 꼽히는 베를린 필, 빈 필, 로열 콘세르트헤바우와 순차적으로 협연 무대를 갖습니다. 오는 10월에는 빈 필하모닉과 함께 서울에서 내한 협연을 진행할 예정입니다.
+https://www.yna.co.kr/view/AKR20270102000300005
 
-**배우 김우빈, 새해 맞아 서울아산병원에 1억 원 기부**
-배우 김우빈이 2027년 새해를 맞아 서울아산병원에 취약계층 환자 지원을 위한 기부금 1억 원을 전달했습니다. 김우빈은 매년 꾸준한 나눔 활동을 이어오고 있습니다.
-https://www.yna.co.kr/view/AKR20270101027800005
+**조선시대 '책가도'의 가상현실 재해석…동대전도서관 기획전**
+대전 동대전도서관 전시실에서 조선시대 민화 책가도를 가상현실(VR) 및 미디어 아트로 재해석한 기획전이 개최됩니다. 전통 예술과 디지털 기술을 결합하여 방문객들에게 고전의 색다른 시각적 체험을 선사합니다.
+https://www.yna.co.kr/view/AKR20270102033000063
 
-**영화 '어벤져스: 둠스데이' 개봉 17일 만에 500만 관객 돌파**
-영화 '어벤져스: 둠스데이'가 개봉 17일 차인 1일 누적 관객 수 500만 명을 넘어섰습니다. 이는 지난해 개봉작 중 5번째로 500만 고지를 밟은 기록입니다.
-https://www.yna.co.kr/view/AKR20270101026000005
-
-**가수 비, 미얀마 공연 논란에 "정치적 목적 없는 순수 행사" 해명**
-가수 비가 내전 상태인 미얀마에서 열린 새해맞이 행사에 참석해 일각에서 논란이 일자 직접 입장을 밝혔습니다. 정치적 목적이 없는 민간 차원의 문화 행사였다고 해명했습니다.
-https://www.yna.co.kr/view/AKR20270101028500005
-
-**강원 춘천 상중도에 35ｍ 높이 목조전망대 조성 추진**
-강원 춘천시 상중도 일대에 국산 목재를 활용한 35ｍ 높이의 목조전망대가 들어섭니다. 춘천시는 국비 65억 원을 확보하고 신속히 사업을 추진할 방침입니다.
-https://www.yna.co.kr/view/AKR20261231115400062
+**충북도, 농식품과 관광 결합한 'K-미식 체험벨트' 조성**
+충청북도가 지역 농특산물과 관내 관광 자원을 연계하는 'K-미식 체험벨트 조성사업'을 시작합니다. 지역 특화 먹거리 체험 상품을 개발하여 미식 관광객 유치와 농가 소득 증대를 동시에 도모합니다.
+https://www.yna.co.kr/view/AKR20261231138500064
 
 ## 🇺🇸 미국경제
 
-**뉴욕증시, 지정학적 긴장 속에 연말 산타랠리 없이 나흘 연속 하락**
-미국 뉴욕증시가 이란 관련 지정학적 리스크와 관세 및 금리 우려가 겹치며 나흘 연속 하락세로 마감했습니다. 연말 기대감을 모았던 '산타랠리'는 나타나지 않았습니다.
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tMTV0VjJYWVllenFULWZfSUNvd1lVOGpNMUstRFB1VlFmZVFuVmY3c2hWLU5pRzEzblF6Q1puWkdnN0FhaGtwOTdxc195RGpad1JVa2VBeFJydGvSAWBBVV95cUxOWE9PNFllc2FHZFE5N3lZR0xNU2gyRkNMMjNkV0o4WWFicFpqMnI4SU1kOUNYdHQySUY4YnBXMGFkVTFrTDV1TGIwNzZfa3BRY0ZGZmg3SUZvSTRBcnhOVy0?oc=5
+**뉴욕증시, 중동 긴장 및 금리 압박 속 연말·새해 일제 하락**
+뉴욕증시가 중동발 지정학적 리스크와 미 연준의 금리 우려가 겹치면서 약세로 거래를 마감했습니다. 연말 산타랠리가 부재한 가운데 악재성 요소들이 시장 하방 압력을 높였습니다.
+https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3R2xlSlNMN0dNSW5rTzZHRlZ1aFpUOWEyODl5WnhtLXB1YmxzdE11T0I4Ym5iNXN4NFV5d1lYMkl4MHBDZmZnbHVVRXBWZE5GYUc3N1c1d9IBXEFVX3lxTFBVNEYxZmdkYTdXX3d3djU1Zzl6T3R6ckhaMnhpMXV2bHNXWEpTSFY2dmJuSU01N093dVNZc2NzelJPbXVRczNRSm9JMGlyLWp0SC1qS3owMUllNWJt?oc=5
 
-**월가, 올해 증시 향방 연준 금리 정책에 달렸다 분석**
-뉴욕증시의 새해 향방이 미 연방준비제도(Fed)의 금리 인하 경로와 기준금리 행보에 좌우될 것으로 월가는 분석하고 있습니다. 지정학적 불확실성 관리도 주요 관건으로 꼽힙니다.
-https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qa2pvODZGSGxEeFQ0VUtlbTRIWDhXR0M3d3R2YUxXLWZjZmlXNkpzUGttUmxRWjJ6ZDNuVGNsZGlLTnRyamJmVnFXMzAzdkp1VEZsSTdyRFVRdnRkeGxWWXNsVFdOeUZm?oc=5
+**월가, 연준의 2027년 금리 인상 전환 및 통화 긴축 경고**
+미국 연준이 통화 완화 대신 다시 금리를 인상할 수 있다는 월가의 경고가 제기되었습니다. 연준 12월 의사록의 매파적 조치 가능성과 인플레이션 반등 우려가 주요 근거로 제시되었습니다.
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjUzeWZ1a3BOUlpVTUQ1UE9Xdlh3SGJoNk16U2hQUkkxNVVEbVVlLWJZSDllT2dGcUJkRFM2VDl2VmNWZjFhS28tTVRaQTNLWkNmQV9XQ24zX1dNV2pGNXRYOS1ZM0pVVnEzSTdXUGFZSFJ6VzhUWld3QzZfeDM0VzA1TXpxODFW?oc=5
+
+**미국 상반기 금리 세 차례 인상 가능성…8일 고용지표 주목**
+미 연준이 올해 상반기 중 최대 3차례 금리 인상을 단행할 수 있다는 분석이 늘고 있습니다. 정책 방향의 분수령이 될 1월 8일 미국 고용지표 발표에 금융 시장의 주목이 집중되고 있습니다.
+https://news.google.com/rss/articles/CBMiggFBVV95cUxNT1hKTVpkYTVXeW5mRFJjREJCbUpvVHRHRHVtbi0zZUxiUXc0UWtFTG1kNm5KZzhCS1hJdnpDbER2NUZ6Zmx1Yl9Ud3JjazdhOVhNQWhUQmJoOWhRZWx6SVJhSk9sMXRaVm1HUG1RRENWVm5LVHdrT3l0N0xwNWtZdUF3?oc=5
+
+**연준 독립성 논란 및 국채시장 불안에 금융 충격 경고**
+행정부의 정치적 압박에 따른 연준의 독립성 훼손과 국채 금리 변동성 확대가 미국 금융 시장의 불안 요소로 지적됩니다. 금융 전문가들은 국채 시장 불확실성이 자칫 금융 충격으로 이어질 수 있음을 지적했습니다.
+https://news.google.com/rss/articles/CBMic0FVX3lxTFB6VlVadXYwc216SEZ3SUlJT2FYTWxHUENMSURJUmw5MXRuQll3amE3a3h4Rmt1TlNQOUs4VEJVdWRpSU8tdUFOcXFiVnFkS3k1Skw1OF9MVS13RUt6ZE1SRFhzWEZuTWo1UDhaT1JZR2RqWUk?oc=5
 
 ## 🏠 부동산
 
-**서울 주택 월세 비중 70% 기록…'전세의 월세화' 지속**
-서울 지역 주택 거래 중 월세 거래 비율이 70%에 달하며 전세의 월세화 현상이 가속화되고 있습니다. 고금리와 전세 사기 우려 등으로 월세 선호 현상이 짙어진 것으로 분석됩니다.
-https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hR0Fnd3hTQVRMZER0aURuYmt2U2FQM0pOTlNYWHh3T09FalJ2NGdkdlNraTZfSnNMR0FxZDBISnA2em0tZUFwS3VoSWRxYjlYLUFVREk5SkVxd29ueWV4ay12dVFhZw?oc=5
+**1월 첫째 주 '디에이치 반포124' 등 전국 2,083가구 청약 접수**
+새해 첫 주 전국 6개 단지에서 총 2,083가구의 아파트 청약 접수가 시작됩니다. 서울 강남권 핵심 재건축단지인 '디에이치 반포124'를 비롯해 분양 시장의 청약 결과에 관심이 쏠립니다.
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE95SDBNa2RBbGh6cjMtUDUwSWRYbWdnbFQtYVVlcEx0cmZtTzdkd1ZqdDRELWNpMEE2cDlJeE1hOXdOMVJzdmlfQlFWQXh5WnFCeUFzNjBaZmxSeUU?oc=5
 
-**서울 아파트 매매가격 5주 연속 하락…전세가격은 보합세**
-서울 아파트 매매가격이 관망세 속에서 5주 연속 하락세를 이어갔습니다. 반면 전세가격은 매물 수급 상황에 따라 변동 없이 보합세를 유지했습니다.
-https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNUjVpZnFyNzZIRW5ibWhWeEJiNGN0TWVYRE1maUcxbzZ5R2RrM19ZNm1kRWVpbC1aaGtOZ085aVVBNWRKcE5NQlhUQXhXZU1FR2EwTzNDd3VmVkR3TzRTWG1UeVlxamM?oc=5
+**서울 아파트 청약 60% 59㎡ 소형에 집중…소형 선호 심화**
+서울 아파트 청약 시장에서 전용면적 59㎡ 이하 소형 평형 쏠림 현상이 강해지고 있습니다. 높은 분양가 부담과 1~2인 가구 증가의 영향으로 전체 청약 신청의 약 60%가 59㎡에 집중되었습니다.
+https://news.google.com/rss/articles/CBMiYEFVX3lxTE41b0k0THlfN0E5ZTBLOUJVV3BZbTA5dXRpQ2Rab2Zpb1dXOGJ5cTNYMVZzTVJ4V1pwUmx1bExKb21GOEdGWUI3QjNBN2hHTG9hS1RRQTEyVjJnaUxHZG1WbNIBeEFVX3lxTE5qUUM1ZHJhMVNVWG1XNUFpZnJPZ292RDlnYW92bGJibkRhd25IaHEzM0Iya3pCRGgtZjk2TVVMUk52bUZqNk1aa09aZF9Gd0NuVV9Dc3E0cTRvc0hNSDlFMUdUeDJqd1NSTUMwRGdXLVdHTE52LXhkZw?oc=5
 
-**새해 첫 달 전국 9천329가구 청약 물량 공급**
-과천주공 재건축 단지를 비롯해 1월 중 전국에서 총 9,329가구가 분양 청약에 나섭니다. 새해 첫 청약 시장의 흥행 여부가 향후 분양 시장의 척도가 될 전망입니다.
-https://news.google.com/rss/articles/CBMicEFVX3lxTFB3UmVfbk1UMzhoYWFNZHJuQW1rY19vdHJMTTUzeGJrTUd5TTZmM09vNFRUYmg4QXRHZGhHbUwxS3Y4OHBraE1XOWRfaHVHZGdzS3dVM1prZzB3NjZBM3N3bGlBa3d1MmMzS3VNQUg4dUQ?oc=5
+**재건축 공사비 급등…강남 은마아파트 분담금 가구당 9억 추정**
+원자재 및 인건비 상승으로 재건축 사업비가 크게 올라 조합원들의 부담이 가중되고 있습니다. 강남의 대표 재건축 단지인 은마아파트의 경우 사업 추진 시 가구당 평균 9억 원 수준의 분담금이 발생할 것으로 분석되었습니다.
+https://news.google.com/rss/articles/CBMiWEFVX3lxTE81bUMycUl2OGcxX3VHRWRHYzV0ZGVnbnRTMTlWQmFhNmxsVkpJN1BWWThRUFhyN05zX0VQN2h5V19ZV2liN2k1U1NWVVVMZUtYTlozZmJBcWY?oc=5
 
-**실거주 안 한 서울 1주택자 대상 전세대출 규제 강화**
-서울 지역 내 실거주하지 않는 1주택자에 대한 전세대출 규제가 엄격히 적용됩니다. 갭투자 차단과 실수요자 중심의 시장 정착을 위한 조치로 풀이됩니다.
-https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qTlp6WG9LTTJ0VHpfWnNlcUxOSVFYUndDTno4U3l6NFVTTUpES3FSa1d5cUhWbUNGbXB2bHM3N2RZa1lyVzM4U2ZDRzUxLUhZYUhBXw?oc=5
+**정부, 새해 공적임대주택 공급 가속화…든든전세·미분양 매입 확대**
+정부가 서민 주거 안정을 도모하기 위해 새해 공적임대주택 공급을 대폭 확대합니다. LH 등을 통해 든든전세 900가구 모집을 시작하고, 지방 미분양 주택 매입을 늘려 임대주택으로 활용할 계획입니다.
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE46OGVuVGYtczdhOVRzYzN3ejg4TEFmNmdON1MyWFNDV3RhZmhZLWdsTkVyLWNXUnJzV0tKZko2X1RiRU0yTGZQZ3lJVHlKc2wwa3RhWXFvRVdtQkpZ?oc=5
 
-**목동·잠실·분당 재건축 본격화…공사비 및 분담금이 변수**
-목동, 잠실, 분당 등 핵심 재건축 정비사업이 본격 궤도에 오르고 있습니다. 다만 상승한 공사비와 조합원 분담금 규모가 향후 사업 속도의 핵심 변수로 떠올랐습니다.
-https://news.google.com/rss/articles/CBMiakFVX3lxTE1CNUJ5aUxtNXZERUNrY3h1VjM5ZkxhdDAtV3lHUWZoLXRkc2lqTzlvMWMtWjlFd29VTUdibXY2TVF5YnRiV2xkckZVSjNNMXo1R3B4cnJpVVpsV2hycWNMRmhBcUFpZVh1bFE?oc=5
+**지방 및 서울 외곽 재건축 정비사업 시동**
+서울 관악구 미성동 건영아파트가 사업성 보정계수를 적용받아 620가구 규모로 재건축을 추진하며, 충북 제천 청전·시영 아파트도 1,183가구 규모의 대단지로 재건축 본궤도에 올랐습니다.
+https://news.google.com/rss/articles/CBMibkFVX3lxTFA3Zk4xT0RyU2xZZk5NSkQ3MUJvdmxXTWFZLXdKcEU2clVOOXhhTkxtM00tNl9tNHNVdE50ZE91YXZMMm40UnNieDA2TTc5UWN6cWRpeW1NWTk3SHNBb2FjRnptb2JiaUczU2NlTlRn0gFwQVVfeXFMUDFKWnVKQUpPUUNsZHdoSVd1MWNpemFQY0JLTGJBOG16dHVCeGZBM1Z4RkdNMTg5MzlVaktNMjNyRWN3ckRtTXZqcHdISjloeUwyTmJnTlp3N1Z4NUlnM2ZNVXdfd0FKQjVqX1J4RHE3Nw?oc=5
 
 ---
 연합뉴스 RSS 기반 · 자동 생성 브리핑
